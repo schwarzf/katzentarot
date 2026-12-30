@@ -10,114 +10,23 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Tarocchi dei gatti">
   <meta property="og:locale" content="it_IT">
-  <meta property="og:url" content="https://schwarzf.github.io/katzentarot/it/">
-  <meta property="og:image" content="https://schwarzf.github.io/katzentarot/assets/previews/it/katzentarot.jpg">
+  <meta property="og:url" content="https://felinopia.com/it/">
+  <meta property="og:image" content="https://felinopia.com/assets/previews/it/katzentarot.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="alternate" hreflang="de" href="https://schwarzf.github.io/katzentarot/">
-  <link rel="alternate" hreflang="en" href="https://schwarzf.github.io/katzentarot/en/">
-  <link rel="alternate" hreflang="fr" href="https://schwarzf.github.io/katzentarot/fr/">
-  <link rel="alternate" hreflang="es" href="https://schwarzf.github.io/katzentarot/es/">
-  <link rel="alternate" hreflang="pt-BR" href="https://schwarzf.github.io/katzentarot/pt/">
-  <link rel="alternate" hreflang="it" href="https://schwarzf.github.io/katzentarot/it/">
-  <link rel="alternate" hreflang="x-default" href="https://schwarzf.github.io/katzentarot/en/">
-  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
-  <link rel="manifest" href="../assets/app-it.webmanifest">
-  <meta name="theme-color" content="#f1e8d4" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0b1222" media="(prefers-color-scheme: dark)">
-  <script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
-  <link rel="stylesheet" href="../assets/style.css?v=1b8b1a1203">
-  <script src="../assets/labels-it.js?v=1b8b1a1203" defer></script>
-  <script src="../assets/deck-it.js?v=1b8b1a1203" defer></script>
-  <script src="../assets/cat.js?v=1b8b1a1203" defer></script>
-  <script src="../assets/days.js?v=1b8b1a1203" defer></script>
-  <script src="../assets/years.js?v=1b8b1a1203" defer></script>
-  <script src="../assets/notes.js?v=1b8b1a1203" defer></script>
-  <script src="../assets/sound.js?v=1b8b1a1203" defer></script>
-  <script src="../assets/page.js?v=1b8b1a1203" defer></script>
-  <script src="../assets/picture.js?v=1b8b1a1203" defer></script>
-  <script src="../assets/share.js?v=1b8b1a1203" defer></script>
-  <script src="../assets/occasions.js?v=1b8b1a1203" defer></script>
-  <script src="../assets/rewards.js?v=1b8b1a1203" defer></script>
-  <script src="../assets/draw.js?v=1b8b1a1203" defer></script>
-  <script src="../assets/home.js?v=1b8b1a1203" defer></script>
+  <link rel="canonical" href="https://felinopia.com/it/">
+  <script src="../umzug.js"></script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://felinopia.com/it/"></noscript>
+  <style>body{margin:0;padding:12vh 1.25rem;background:#f1e8d4;color:#15233f;font:1.1rem/1.6 system-ui,sans-serif;text-align:center}main{max-width:34rem;margin:auto}h1{line-height:1.2}a{color:inherit}.button,button{display:inline-block;margin:.4rem;padding:.7rem 1.2rem;border:1.5px solid #b98f45;border-radius:2rem;background:none;color:inherit;font:inherit;text-decoration:none;cursor:pointer}[hidden]{display:none}@media(prefers-color-scheme:dark){body{background:#0b1222;color:#f3e6c8}}</style>
 </head>
-<body data-base="../" data-version="1b8b1a1203">
-  <header>
-    <nav class="menu" aria-label="Menu principale"><a href="../it/" aria-current="page">Pesca carta</a><a href="../it/album/">Album</a><a href="../it/carte/">Tutte le carte</a></nav>
-    <details class="languages"><summary aria-label="Lingua: Italiano (IT)" data-code="it"><span>Italiano</span></summary><div><a href="../" lang="de" hreflang="de">Deutsch</a><a href="../en/" lang="en" hreflang="en">English</a><a href="../fr/" lang="fr" hreflang="fr">Français</a><a href="../es/" lang="es" hreflang="es">Español</a><a href="../pt/" lang="pt-BR" hreflang="pt-BR">Português</a></div></details>
-    <button id="theme" type="button" hidden></button>
-  </header>
+<body>
   <main>
-    <h1>Tarocchi dei gatti</h1>
-    <p class="lead">Ogni giorno ti aspetta una nuova carta. Il gatto ha un’opinione in merito.</p>
-    <nav class="modes" aria-label="Stesa"><a href="../it/" aria-current="page">Una carta</a><a href="../it/tre-carte/">Tre carte</a><a href="../it/tu-e-il-tuo-gatto/">Tu e il gatto</a></nav>
-    <noscript><p>Per pescare le carte questa pagina ha bisogno di JavaScript.</p></noscript>
-    <script>var early=[];function keepEarly(e){var p=e.target.closest('.pick');if(p&&early.indexOf(p)<0)early.push(p)}addEventListener('click',keepEarly)</script>
-    <p id="prompt" hidden><span></span> <button class="today" type="button" hidden>Torna alla carta del giorno</button></p>
-    <div id="deck" role="group" aria-label="Quattro carte coperte">
-        <button class="pick" type="button" aria-label="Gira la carta 1"><img src="../cards/back.svg" alt="" width="700" height="1200"></button>
-        <button class="pick" type="button" aria-label="Gira la carta 2"><img src="../cards/back.svg" alt="" width="700" height="1200"></button>
-        <button class="pick" type="button" aria-label="Gira la carta 3"><img src="../cards/back.svg" alt="" width="700" height="1200"></button>
-        <button class="pick" type="button" aria-label="Gira la carta 4"><img src="../cards/back.svg" alt="" width="700" height="1200"></button>
-    </div>
-    <section id="reading" class="reading" hidden>
-      <div class="card"><img class="front" alt="" width="700" height="1200"><img class="back" src="../cards/back.svg" alt="" width="700" height="1200"></div>
-      <div class="text">
-        <p class="day" hidden></p>
-        <h2 tabindex="-1"></h2>
-        <blockquote></blockquote>
-        <p class="meaning"></p>
-        <p class="actions"><button id="share" type="button" data-label="Condividi carta">Condividi carta</button> <button id="again" type="button">Mescola di nuovo</button> <button class="today" type="button" hidden>Torna alla carta del giorno</button></p>
-      <section id="sharing" aria-label="Condividi" hidden>
-        <img alt="" hidden>
-        <div>
-          <fieldset class="format"><legend>Formato</legend><label><input type="radio" name="format" value="story" checked><span>Storia</span></label><label><input type="radio" name="format" value="post"><span>Post</span></label></fieldset>
-          <label class="name" data-label="Mostra «{name}» nell’immagine e nel link" hidden><input type="checkbox" id="with-name" checked> <span></span></label>
-          <p class="actions"><button id="share-image" type="button" hidden>Condividi immagine</button> <a id="save-image" hidden>Salva immagine</a> <button id="send-link" type="button" data-label="Condividi link">Condividi link</button></p>
-          <p id="platforms">Condividi su: <a target="_blank" rel="noopener noreferrer">WhatsApp</a> <a target="_blank" rel="noopener noreferrer">Facebook</a> <a target="_blank" rel="noopener noreferrer">Pinterest</a></p>
-          <p class="hint holding"></p>
-          <p class="hint" role="status"></p>
-          <p class="treat"><a href="https://ko-fi.com/florianschwarz46395" target="_blank" rel="noopener noreferrer"><img src="../assets/treat-cat.svg" alt="" width="224" height="222"><span>Offri un bocconcino al gatto su Ko-&#8288;fi</span></a></p>
-        </div>
-      </section>
-        <p class="asleep" hidden>Adesso il gatto dorme. Domani avrà una nuova opinione.</p>
-        <p class="collected" hidden><span></span> <a href="album/">Vedi l’album</a></p>
-        <p class="reward" hidden><span></span> <a href="il-mio-gatto/#extras">Guarda</a></p>
-        <p class="invite" hidden><a href="../it/app/">Usalo come app, con promemoria quotidiano</a></p>
-        <h3>Significato</h3>
-        <p class="detail"></p>
-        <h3>Una domanda per te</h3>
-        <p class="question"></p>
-        <div class="jotting" hidden>
-          <label for="note">La tua nota</label>
-          <textarea id="note" rows="4" maxlength="2000" autocomplete="off"></textarea>
-          <p id="noted" class="hint" role="status"></p>
-        </div>
-      </div>
-    </section>
-    <p class="yearly" data-text="Che cosa ti porterà il {year}?" hidden><span></span> <a href="carta-dell-anno/">Pesca la tua carta dell’anno</a></p>
-    <p class="sound"><button id="sound" type="button" hidden></button></p>
-    <aside class="own" data-slot="0" aria-labelledby="own-0">
-      <img src="../assets/own-cat.svg" alt="" width="364" height="452">
-      <div>
-        <h2 id="own-0">Il tuo gatto sulle carte</h2>
-        <p>Scegli il pelo, il disegno, l’età, gli occhi e il nome. Poi sarà lui il protagonista.</p>
-        <a href="../it/il-mio-gatto/">Crea il tuo gatto</a>
-      </div>
-    </aside>
-    <section class="others">
-      <h2>Altre carte ancora</h2>
-      <ul>
-        <li><a href="../it/quiz/">Quale carta è il tuo gatto?</a> <span>Sei domande, una risposta.</span></li>
-        <li><a href="../it/croce-celtica/">Croce celtica</a> <span>Dieci carte per una grande domanda.</span></li>
-        <li><a href="../it/due-gatti/">Due gatti</a> <span>Come vanno d’accordo?</span></li>
-        <li><a href="../it/carta-dell-anno/">Carta dell’anno</a> <span>Una carta per tutto l’anno.</span></li>
-      </ul>
-    </section>
+    <h1>I Tarocchi dei gatti hanno traslocato</h1>
+    <p>Ora li trovi su felinopia.com.</p>
+    <p id="app" hidden>Questa app appartiene ancora al vecchio indirizzo. Apri quello nuovo: il tuo album, il tuo diario e il tuo gatto ti seguono, e lì trovi come rimettere l’app nella schermata Home. Se non funziona, copia il link e aprilo nel tuo browser. Contiene anche le tue note, quindi non condividerlo.</p>
+    <p><a class="button" id="open" href="https://felinopia.com/it/" data-app="it/app/">Vai a felinopia.com</a> <button id="copy" type="button" data-done="Link copiato" data-failed="Non è stato possibile copiare." hidden>Copia link</button></p>
+    <p role="status"></p>
   </main>
-  <footer><p>Solo per divertimento. Il gatto declina ogni responsabilità.</p><p class="treat"><a href="https://ko-fi.com/florianschwarz46395" target="_blank" rel="noopener noreferrer"><img src="../assets/treat-cat.svg" alt="" width="224" height="222"><span>Offri un bocconcino al gatto su Ko-&#8288;fi</span></a></p><p><a href="../it/note-legali/">Note legali</a> <a href="../it/privacy/">Privacy</a></p></footer>
 </body>
 </html>

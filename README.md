@@ -1,110 +1,11 @@
-# Katzentarot
+# Katzentarot ist umgezogen
 
-Tarot mit Katzen in sechs Sprachen (Deutsch, Englisch, Französisch, Spanisch, brasilianisches Portugiesisch, Italienisch), mit hellem und dunklem Modus.
+Das Katzentarot liegt jetzt unter [felinopia.com](https://felinopia.com/). Programm, Texte und Verlauf stehen im Repo [felinopia](https://github.com/schwarzf/felinopia), **Änderungen gehören dorthin**.
 
-Adresse: https://schwarzf.github.io/katzentarot/ (weitere Sprachen: `/en/`, `/fr/`, `/es/`, `/pt/`, `/it/`)
+Dieses Repo leitet nur noch alte Links weiter: `site/` enthält für jede frühere Seite eine kleine Weiterleitung. Sie nimmt mit, was der Browser unter der alten Adresse gespeichert hat (Album, Tagebuch, Jahreskarten, eigene Katzen, Einstellungen). Deshalb darf hier weder die Domain eingetragen noch GitHub Pages abgeschaltet werden.
 
-## Aufbau
-
-- `site/`: die fertige Website. Jeder Push auf `main` veröffentlicht diesen Ordner über GitHub Pages.
-- `data/cards/`: Namen und Texte aller 78 Karten, je Sprache eine Tabelle (Tabulator-getrennt): Katzenspruch, Kurzdeutung, ausführliche Deutung, eine Frage, ein Text über die Katze für die Legung „Du und deine Katze“ und einer über zwei Katzen.
-- `tools/`: zeichnet die Karten. `kit.py` enthält Posen, Fellfarben, Symbole und Kulissen, `majors.py` die großen und `minors.py` die kleinen Arkana.
-- `tools/build.py` baut alles. `pictures.py` schreibt die Bilder, `pages.py` die Seiten mit dem Rahmen aus `layout.py`, `deck.py` verbindet Texte und Zeichnungen.
-- `tools/texts/`: alle Texte der Seiten, je Sprache eine Datei. Unter `LABELS` stehen dort auch die kurzen Texte, die erst im Browser erscheinen, geordnet nach Skript. Fehlt in einer Sprache etwas, bricht der Bau ab.
-- `tools/previews.js`: malt die Vorschaubilder für Links in sozialen Medien nach `site/assets/previews/`. Nach Änderungen an Kartenbild, Name oder Spruch einmal `node tools/previews.js` starten, ein Test erinnert daran.
-- `tools/app.py`: App auf dem Startbildschirm und Kalenderdateien für die tägliche Erinnerung. Die Symbole zeichnet `node tools/icons.js` aus `favicon.svg`, das ist nur nach einer Änderung am Gesicht nötig.
-- `data/legal/`: Impressum und Datenschutzerklärung je Sprache. `tools/legal.py` setzt die Angaben des Betreibers aus `data/operator.json` ein. Neue Funktionen, die Daten speichern oder übertragen, gehören auch dort hinein. In `operator.json` steht auch die Adresse der Ko-fi-Seite (`kofi`). Der Link dorthin steht im Fuß und im Feld zum Teilen, bewusst nicht auf der Erinnerungskarte.
-- `site/assets/`: Gestaltung und Programm, siehe unten.
-- `tests/`: Prüfungen ohne Browser (`unit`) und im Browser (`browser`).
-
-### Eine weitere Sprache
-
-1. `tools/texts/<Sprache>.py`, `data/cards/<Sprache>.tsv` und `data/legal/<Sprache>/` nach dem Vorbild einer vorhandenen Sprache anlegen.
-2. Das Kürzel in `LANGS` in `tools/texts/__init__.py` ergänzen.
-3. Bauen, danach `node tools/previews.js` für die Vorschaubilder.
-
-Sprachauswahl, Sitemap, Verweise für Suchmaschinen, App und Kalenderdateien entstehen von selbst, und die Tests prüfen die neue Sprache mit. Die Kartenschrift Federo enthält nicht alle Buchstaben, zum Beispiel fehlen polnische und türkische.
-
-### Programm
-
-Jede Seite lädt nur, was sie braucht. Welche Skripte das sind, steht in `tools/pages.py`. Die Skripte teilen sich nur, was sie an `window` hängen.
-
-| Datei | Aufgabe | bietet |
-|---|---|---|
-| `page.js` | auf jeder Seite: Hell und Dunkel, Links teilen, Adressen, Datum, Feld der eigenen Katze | `Page` |
-| `deck-<Sprache>.js` | Kartentexte, erzeugt | `DECK` |
-| `labels-<Sprache>.js` | kurze Texte für die Skripte, erzeugt | `LABELS` |
-| `cat.js` | eigene Katze: Farben, Muster, Speicher, Link | `OwnCat` |
-| `days.js` | Karte des Tages, Album und Sicherungslink im Speicher | `Days` |
-| `notes.js` | Notizen je Tag | `Notes` |
-| `backup.js` | Sicherung von Album, Notizen und Jahreskarten als Link oder Datei | `Backup` |
-| `rewards.js` | Belohnungen fürs Sammeln und die gewählte Kartenrückseite | `Rewards` |
-| `occasions.js` | Besondere Tage mit eigenem Spruch und eigener Rückseite, auch Vollmond | `Occasions` |
-| `years.js` | Jahreskarten | `Years` |
-| `sound.js` | Miauen abspielen | `Meow` |
-| `picture.js` | malt aus den Karten ein Bild zum Teilen | `Picture` |
-| `share.js` | Feld zum Teilen: Bild, Link und Plattformen | `Sharing` |
-| `draw.js` | Gemeinsames beim Ziehen: Karte zeigen, Tonschalter, frühes Tippen | `Draw` |
-| `home.js`, `spread.js`, `overview.js`, `album.js` mit `diary.js` und `safe.js`, `card.js`, `editor.js`, `year.js`, `app.js` | je eine Seite: Startseite, Legungen, Übersicht, Album, einzelne Karte, „Meine Katze“, Jahreskarte, App und Erinnerung | |
-
-`cat.js`: Die eigene Katze (Farben, Muster, Speicher, Link). Sie färbt die Vorlagen aus `site/cards/own/` im Browser ein. Welche Katze einer Karte ersetzt wird, steht unter `MAIN` in `majors.py` und `minors.py`. Muster, Langhaar und runde Kätzchenaugen sind Ebenen (`class="l-…"`) aus `tools/kit.py`, die `cat.js` ein- und ausblendet. Auf den Karten in `FREE` (`tools/pictures.py`) ist ein Kätzchen im Ganzen kleiner.
-
-Erzeugt und nicht von Hand zu ändern: alles in `site/` außer `site/assets/`, und dort `deck-*.js`, `labels-*.js`, `letters.json`, `favicon.svg`, `own-cat.svg`, `treat-cat.svg`, die `.webmanifest`-Dateien und `icons/`. Nach einer Änderung an `data/`, `tools/` oder `site/assets/` neu bauen (der Bau setzt auch den Stempel `?v=…`, damit Browser keine alten Dateien verwenden) und mit einchecken:
+`site/` ist erzeugt und nicht von Hand zu ändern. Neu bauen im Repo `felinopia`:
 
 ```bash
-pip install -r tools/requirements.txt
+python3 tools/old_address.py ../katzentarot/site
 ```
-
-```bash
-python3 tools/build.py
-```
-
-Lokal ansehen:
-
-```bash
-python3 -m http.server -d site 8000
-```
-
-## Tests
-
-ESLint, Ruff (für `tools/`), Tests und ein Abgleich der gebauten Dateien laufen bei jedem Push. Schlägt etwas fehl, wird nicht veröffentlicht. Lokal:
-
-```bash
-npm ci
-```
-
-```bash
-npm test
-```
-
-```bash
-ruff check tools
-```
-
-Die Browsertests laufen bei jedem Push in Chromium, WebKit (Safari) und Firefox, lokal nur in Chromium. Mit `BROWSER=webkit` oder `BROWSER=firefox` lässt sich ein anderer wählen. Fehlt der Browser dafür, einmalig `npx playwright install chromium` ausführen oder mit `BROWSER_PATH` einen schon installierten angeben. Jede Datei in `tests/browser/` gehört zu einem Thema, Gemeinsames steht in `helpers.js`.
-
-## Stand
-
-Alle 78 Karten sind da. Impressum und Datenschutzerklärung sind online. Seit dem 28. Dezember 2026 ist die Seite vom Betreiber für Suchmaschinen freigegeben.
-
-Besucher können ihre eigene Katze zusammenstellen, sie ersetzt dann auf jeder Karte die Hauptkatze.
-
-Die erste Karte, die man an einem Tag auf der Startseite umdreht, ist die Karte des Tages (`site/assets/days.js`). Sie gilt bis Mitternacht, danach zieht man frei.
-
-Alle Karten des Tages kommen ins Sammelalbum unter `/album/`. Es zeigt nur gesammelte Karten, die Übersicht unter `/karten/` alle. Alte Links mit `karten/#album` leitet `overview.js` weiter. Nach 78 verschiedenen Karten ist es voll, dann beginnt eine neue Runde. Eine Sicherung bringt Karten, Notizen und Jahreskarten auf ein anderes Gerät: als Link, solange alles hineinpasst, sonst als Datei. Ihr Aufbau steht in `site/assets/backup.js` und `days.js` und muss lesbar bleiben, weil Leute alte Links und Dateien aufheben. Weitere Ideen stehen in `BACKLOG.md`.
-
-Legungen gibt es vier: `/drei-karten/`, `/du-und-deine-katze/`, `/zwei-katzen/` und `/keltisches-kreuz/` mit zehn Karten. Alle laufen mit `site/assets/spread.js`, ihre Plätze und Texte stehen unter `SPREAD` in `tools/texts/`. Für `/zwei-katzen/` lässt sich unter `/meine-katze/#2` eine zweite Katze gestalten, die Texte über beide stehen in den Spalten `de_both` und `en_both` von `data/cards.tsv`. Das Quiz unter `/quiz/` steht mit Fragen und Ergebnissen in `tools/quiz.py`: Jede Karte hat eine Antwortfolge, `site/assets/match.js` wählt die ähnlichste. Die Erinnerungskarte unter `/erinnerung/` steht in `tools/memorial.py`. Sie bleibt bewusst ohne Scherze, speichert nichts und ist nur auf `/meine-katze/` verlinkt. Beim Umdrehen miaut es leise, wenn man den Ton einschaltet, abgespielt von `site/assets/sound.js`.
-
-Es gibt 26 Töne in `site/assets/meows/`: einen für jede große Karte und einen je Farbe. `python3 tools/sounds.py [Name …]` mischt sie neu (braucht numpy und ffmpeg), nur `02-hohepriesterin.mp3` ist fertig abgelegt. Die Aufnahmen in `data/meows/` stammen von Wikimedia Commons und sind frei nutzbar (CC0 oder gemeinfrei):
-
-| Datei | Aufnahme |
-|---|---|
-| `kaetzin` | [Maullido de gata hembra](https://commons.wikimedia.org/wiki/File:Maullido_de_gata_hembra.ogg), George Miquilena, CC0 |
-| `siam` | [Meow of a Siamese cat](https://commons.wikimedia.org/wiki/File:Meow_of_a_Siamese_cat_-_freemaster2.wav), freemaster2, CC0 |
-| `griechin` | [νιαούρισμα](https://commons.wikimedia.org/wiki/File:2015-11-24.%CE%BD%CE%B9%CE%B1%CE%BF%CF%8D%CF%81%CE%B9%CF%83%CE%BC%CE%B1.%CE%9D%CE%B9%CE%AC%CE%BF%CF%85.noise_reduced.flac), Tsester, CC0 |
-| `frage`, `gruss`, `murmeln`, `ruf` | [NoTrip](https://commons.wikimedia.org/wiki/File:NoTrip.ogg), Heismark, gemeinfrei |
-| `klage`, `lang` | [GettingOutImpatient](https://commons.wikimedia.org/wiki/File:GettingOutImpatient.ogg), Heismark, gemeinfrei |
-| `bitte`, `hoch` | [Meow of a pleading cat](https://commons.wikimedia.org/wiki/File:Meow_of_a_pleading_cat.oga), Heismark, gemeinfrei |
-| `schnurren` | [Whiskers' purr](https://commons.wikimedia.org/wiki/File:Whiskers%27_purr_edit.ogg), gemeinfrei |
-
-Gespeichert werden nur die Wahl zwischen hell und dunkel, ein eingeschaltetes Miauen, die Karten des Tages und die eigene Katze, und zwar im Browser. Beim Teilen stehen Karte und Katze im Link hinter dem `#`. Die Schrift Federo steht unter der SIL Open Font License und wird mitgeliefert.

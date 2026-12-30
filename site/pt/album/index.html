@@ -10,207 +10,23 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Tarô dos gatos">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:url" content="https://schwarzf.github.io/katzentarot/pt/album/">
-  <meta property="og:image" content="https://schwarzf.github.io/katzentarot/assets/previews/pt/katzentarot.jpg">
+  <meta property="og:url" content="https://felinopia.com/pt/album/">
+  <meta property="og:image" content="https://felinopia.com/assets/previews/pt/katzentarot.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="alternate" hreflang="de" href="https://schwarzf.github.io/katzentarot/album/">
-  <link rel="alternate" hreflang="en" href="https://schwarzf.github.io/katzentarot/en/album/">
-  <link rel="alternate" hreflang="fr" href="https://schwarzf.github.io/katzentarot/fr/album/">
-  <link rel="alternate" hreflang="es" href="https://schwarzf.github.io/katzentarot/es/album/">
-  <link rel="alternate" hreflang="pt-BR" href="https://schwarzf.github.io/katzentarot/pt/album/">
-  <link rel="alternate" hreflang="it" href="https://schwarzf.github.io/katzentarot/it/album/">
-  <link rel="alternate" hreflang="x-default" href="https://schwarzf.github.io/katzentarot/en/album/">
-  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
-  <link rel="manifest" href="../../assets/app-pt.webmanifest">
-  <meta name="theme-color" content="#f1e8d4" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0b1222" media="(prefers-color-scheme: dark)">
-  <script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
-  <link rel="stylesheet" href="../../assets/style.css?v=1b8b1a1203">
-  <script src="../../assets/labels-pt.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/deck-pt.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/days.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/years.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/notes.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/page.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/backup.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/rewards.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/album.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/diary.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/safe.js?v=1b8b1a1203" defer></script>
+  <link rel="canonical" href="https://felinopia.com/pt/album/">
+  <script src="../../umzug.js"></script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://felinopia.com/pt/album/"></noscript>
+  <style>body{margin:0;padding:12vh 1.25rem;background:#f1e8d4;color:#15233f;font:1.1rem/1.6 system-ui,sans-serif;text-align:center}main{max-width:34rem;margin:auto}h1{line-height:1.2}a{color:inherit}.button,button{display:inline-block;margin:.4rem;padding:.7rem 1.2rem;border:1.5px solid #b98f45;border-radius:2rem;background:none;color:inherit;font:inherit;text-decoration:none;cursor:pointer}[hidden]{display:none}@media(prefers-color-scheme:dark){body{background:#0b1222;color:#f3e6c8}}</style>
 </head>
-<body data-base="../../" data-version="1b8b1a1203">
-  <header>
-    <nav class="menu" aria-label="Menu principal"><a href="../../pt/">Tirar carta</a><a href="../../pt/album/" aria-current="page">Álbum</a><a href="../../pt/cartas/">Todas as cartas</a></nav>
-    <details class="languages"><summary aria-label="Idioma: Português (PT)" data-code="pt"><span>Português</span></summary><div><a href="../../album/" lang="de" hreflang="de">Deutsch</a><a href="../../en/album/" lang="en" hreflang="en">English</a><a href="../../fr/album/" lang="fr" hreflang="fr">Français</a><a href="../../es/album/" lang="es" hreflang="es">Español</a><a href="../../it/album/" lang="it" hreflang="it">Italiano</a></div></details>
-    <button id="theme" type="button" hidden></button>
-  </header>
+<body>
   <main>
-    <h1 tabindex="-1">Seu álbum</h1>
-    <p class="lead">Aqui moram os gatos que você tirou. O álbum não revela quais ainda faltam.</p>
-    <noscript><p class="lead">O álbum precisa de JavaScript.</p></noscript>
-    <p id="blocked" class="lead" hidden>Seu navegador não permite salvar dados, por isso não há álbum aqui. Muitas vezes é por causa da navegação privada.</p>
-    <section id="album" aria-label="Seu álbum" hidden>
-      <div id="restore" role="group" aria-labelledby="restore-text" hidden>
-        <p id="restore-text" role="status"></p>
-        <p class="actions"><button class="yes" type="button">Adicionar</button> <button class="no" type="button" data-no="Não adicionar" data-close="Fechar">Não adicionar</button></p>
-      </div>
-      <p class="empty">Ainda está vazio. A sua carta do dia entra aqui todos os dias, e nenhuma se repete. Depois de 78 cartas, ele fica completo.</p>
-      <p class="count" hidden></p>
-      <progress aria-label="Cartas reunidas" value="0" max="78" hidden></progress>
-      <p class="full" hidden></p>
-      <p class="since" hidden></p>
-      <p class="finished" hidden></p>
-      <p class="goal" hidden></p>
-      <p class="actions"><a class="start" href="../">Tirar a carta do dia</a> <button id="praise" type="button" data-label="Compartilhar a sua conquista" hidden>Compartilhar a sua conquista</button></p>
-      <p class="to-diary" hidden><a href="#diary">Ir para o diário</a></p>
-      <p class="yearly" data-text="Tirar a sua carta para {year}"><a href="../carta-do-ano/"></a></p>
-      <p class="invite" hidden><a href="../../pt/app/">Usar como app, com lembrete diário</a></p>
-      <details id="backup">
-        <summary>Fazer backup do álbum e do diário</summary>
-        <p>O seu álbum e o seu diário ficam só neste navegador. Alguns navegadores apagam tudo se você passar um tempo sem aparecer. Com um backup, você recupera tudo ou leva para outro aparelho: cartas, anotações e cartas do ano.</p>
-        <div class="filled">
-          <p id="private">Ele também contém as suas anotações, então o melhor é enviar só para você.</p>
-          <p id="too-long">Já ficou grande demais para um link, então o seu backup vem em um arquivo.</p>
-          <p class="actions"><button id="save" type="button" data-label="Compartilhar link do backup">Compartilhar link do backup</button> <button id="save-file" type="button">Salvar em um arquivo</button></p>
-        </div>
-        <h2>Carregar backup</h2>
-        <form id="open">
-          <label for="paste">Colar o link do backup</label>
-          <input type="text" id="paste" autocomplete="off" autocapitalize="off" spellcheck="false">
-          <p class="actions"><button type="submit">Carregar link</button></p>
-        </form>
-        <p class="actions"><label class="file"><input type="file" id="open-file" accept=".txt,text/plain"><span>Escolher arquivo</span></label></p>
-        <p class="hint" role="status"></p>
-        <div class="filled">
-          <p class="actions"><button id="erase" type="button">Apagar tudo</button></p>
-          <div id="sure" hidden>
-            <p>Quer mesmo apagar o álbum, as cartas do ano e as anotações? Sem um backup, nada disso pode ser recuperado.</p>
-            <p class="actions"><button id="erase-no" type="button">Manter</button> <button id="erase-yes" type="button">Apagar para sempre</button></p>
-          </div>
-        </div>
-      </details>
-    </section>
-    <section id="years" hidden>
-      <h2>Suas cartas do ano</h2>
-      <p>Elas não contam entre as 78 cartas do seu álbum.</p>
-      <ul class="cards"></ul>
-    </section>
-    <section class="suit" data-suit="major" hidden>
-      <h2>Arcanos maiores</h2>
-      <p>Os grandes temas da vida.</p>
-      <ul class="cards">
-        <li data-id="00-narr" hidden><a href="../../pt/cartas/o-louco/"><img src="../../cards/pt/00-narr.svg" alt="" width="700" height="1200" loading="lazy"><span>O Louco</span></a></li>
-        <li data-id="01-magier" hidden><a href="../../pt/cartas/o-mago/"><img src="../../cards/pt/01-magier.svg" alt="" width="700" height="1200" loading="lazy"><span>O Mago</span></a></li>
-        <li data-id="02-hohepriesterin" hidden><a href="../../pt/cartas/a-sacerdotisa/"><img src="../../cards/pt/02-hohepriesterin.svg" alt="" width="700" height="1200" loading="lazy"><span>A Sacerdotisa</span></a></li>
-        <li data-id="03-herrscherin" hidden><a href="../../pt/cartas/a-imperatriz/"><img src="../../cards/pt/03-herrscherin.svg" alt="" width="700" height="1200" loading="lazy"><span>A Imperatriz</span></a></li>
-        <li data-id="04-herrscher" hidden><a href="../../pt/cartas/o-imperador/"><img src="../../cards/pt/04-herrscher.svg" alt="" width="700" height="1200" loading="lazy"><span>O Imperador</span></a></li>
-        <li data-id="05-hierophant" hidden><a href="../../pt/cartas/o-hierofante/"><img src="../../cards/pt/05-hierophant.svg" alt="" width="700" height="1200" loading="lazy"><span>O Hierofante</span></a></li>
-        <li data-id="06-liebende" hidden><a href="../../pt/cartas/os-enamorados/"><img src="../../cards/pt/06-liebende.svg" alt="" width="700" height="1200" loading="lazy"><span>Os Enamorados</span></a></li>
-        <li data-id="07-wagen" hidden><a href="../../pt/cartas/o-carro/"><img src="../../cards/pt/07-wagen.svg" alt="" width="700" height="1200" loading="lazy"><span>O Carro</span></a></li>
-        <li data-id="08-kraft" hidden><a href="../../pt/cartas/a-forca/"><img src="../../cards/pt/08-kraft.svg" alt="" width="700" height="1200" loading="lazy"><span>A Força</span></a></li>
-        <li data-id="09-eremit" hidden><a href="../../pt/cartas/o-eremita/"><img src="../../cards/pt/09-eremit.svg" alt="" width="700" height="1200" loading="lazy"><span>O Eremita</span></a></li>
-        <li data-id="10-rad" hidden><a href="../../pt/cartas/a-roda-da-fortuna/"><img src="../../cards/pt/10-rad.svg" alt="" width="700" height="1200" loading="lazy"><span>A Roda da Fortuna</span></a></li>
-        <li data-id="11-gerechtigkeit" hidden><a href="../../pt/cartas/a-justica/"><img src="../../cards/pt/11-gerechtigkeit.svg" alt="" width="700" height="1200" loading="lazy"><span>A Justiça</span></a></li>
-        <li data-id="12-gehaengter" hidden><a href="../../pt/cartas/o-enforcado/"><img src="../../cards/pt/12-gehaengter.svg" alt="" width="700" height="1200" loading="lazy"><span>O Enforcado</span></a></li>
-        <li data-id="13-tod" hidden><a href="../../pt/cartas/a-morte/"><img src="../../cards/pt/13-tod.svg" alt="" width="700" height="1200" loading="lazy"><span>A Morte</span></a></li>
-        <li data-id="14-maessigkeit" hidden><a href="../../pt/cartas/a-temperanca/"><img src="../../cards/pt/14-maessigkeit.svg" alt="" width="700" height="1200" loading="lazy"><span>A Temperança</span></a></li>
-        <li data-id="15-teufel" hidden><a href="../../pt/cartas/o-diabo/"><img src="../../cards/pt/15-teufel.svg" alt="" width="700" height="1200" loading="lazy"><span>O Diabo</span></a></li>
-        <li data-id="16-turm" hidden><a href="../../pt/cartas/a-torre/"><img src="../../cards/pt/16-turm.svg" alt="" width="700" height="1200" loading="lazy"><span>A Torre</span></a></li>
-        <li data-id="17-stern" hidden><a href="../../pt/cartas/a-estrela/"><img src="../../cards/pt/17-stern.svg" alt="" width="700" height="1200" loading="lazy"><span>A Estrela</span></a></li>
-        <li data-id="18-mond" hidden><a href="../../pt/cartas/a-lua/"><img src="../../cards/pt/18-mond.svg" alt="" width="700" height="1200" loading="lazy"><span>A Lua</span></a></li>
-        <li data-id="19-sonne" hidden><a href="../../pt/cartas/o-sol/"><img src="../../cards/pt/19-sonne.svg" alt="" width="700" height="1200" loading="lazy"><span>O Sol</span></a></li>
-        <li data-id="20-gericht" hidden><a href="../../pt/cartas/o-julgamento/"><img src="../../cards/pt/20-gericht.svg" alt="" width="700" height="1200" loading="lazy"><span>O Julgamento</span></a></li>
-        <li data-id="21-welt" hidden><a href="../../pt/cartas/o-mundo/"><img src="../../cards/pt/21-welt.svg" alt="" width="700" height="1200" loading="lazy"><span>O Mundo</span></a></li>
-      </ul>
-    </section>
-    <section class="suit" data-suit="staebe" hidden>
-      <h2>Paus</h2>
-      <p>Iniciativa, ideias e correria noturna. O bastão é uma varinha de penas.</p>
-      <ul class="cards">
-        <li data-id="staebe-01" hidden><a href="../../pt/cartas/as-de-paus/"><img src="../../cards/pt/staebe-01.svg" alt="" width="700" height="1200" loading="lazy"><span>Ás de Paus</span></a></li>
-        <li data-id="staebe-02" hidden><a href="../../pt/cartas/dois-de-paus/"><img src="../../cards/pt/staebe-02.svg" alt="" width="700" height="1200" loading="lazy"><span>Dois de Paus</span></a></li>
-        <li data-id="staebe-03" hidden><a href="../../pt/cartas/tres-de-paus/"><img src="../../cards/pt/staebe-03.svg" alt="" width="700" height="1200" loading="lazy"><span>Três de Paus</span></a></li>
-        <li data-id="staebe-04" hidden><a href="../../pt/cartas/quatro-de-paus/"><img src="../../cards/pt/staebe-04.svg" alt="" width="700" height="1200" loading="lazy"><span>Quatro de Paus</span></a></li>
-        <li data-id="staebe-05" hidden><a href="../../pt/cartas/cinco-de-paus/"><img src="../../cards/pt/staebe-05.svg" alt="" width="700" height="1200" loading="lazy"><span>Cinco de Paus</span></a></li>
-        <li data-id="staebe-06" hidden><a href="../../pt/cartas/seis-de-paus/"><img src="../../cards/pt/staebe-06.svg" alt="" width="700" height="1200" loading="lazy"><span>Seis de Paus</span></a></li>
-        <li data-id="staebe-07" hidden><a href="../../pt/cartas/sete-de-paus/"><img src="../../cards/pt/staebe-07.svg" alt="" width="700" height="1200" loading="lazy"><span>Sete de Paus</span></a></li>
-        <li data-id="staebe-08" hidden><a href="../../pt/cartas/oito-de-paus/"><img src="../../cards/pt/staebe-08.svg" alt="" width="700" height="1200" loading="lazy"><span>Oito de Paus</span></a></li>
-        <li data-id="staebe-09" hidden><a href="../../pt/cartas/nove-de-paus/"><img src="../../cards/pt/staebe-09.svg" alt="" width="700" height="1200" loading="lazy"><span>Nove de Paus</span></a></li>
-        <li data-id="staebe-10" hidden><a href="../../pt/cartas/dez-de-paus/"><img src="../../cards/pt/staebe-10.svg" alt="" width="700" height="1200" loading="lazy"><span>Dez de Paus</span></a></li>
-        <li data-id="staebe-11" hidden><a href="../../pt/cartas/pajem-de-paus/"><img src="../../cards/pt/staebe-11.svg" alt="" width="700" height="1200" loading="lazy"><span>Pajem de Paus</span></a></li>
-        <li data-id="staebe-12" hidden><a href="../../pt/cartas/cavaleiro-de-paus/"><img src="../../cards/pt/staebe-12.svg" alt="" width="700" height="1200" loading="lazy"><span>Cavaleiro de Paus</span></a></li>
-        <li data-id="staebe-13" hidden><a href="../../pt/cartas/rainha-de-paus/"><img src="../../cards/pt/staebe-13.svg" alt="" width="700" height="1200" loading="lazy"><span>Rainha de Paus</span></a></li>
-        <li data-id="staebe-14" hidden><a href="../../pt/cartas/rei-de-paus/"><img src="../../cards/pt/staebe-14.svg" alt="" width="700" height="1200" loading="lazy"><span>Rei de Paus</span></a></li>
-      </ul>
-    </section>
-    <section class="suit" data-suit="kelche" hidden>
-      <h2>Copas</h2>
-      <p>Sentimentos, proximidade e tigelas de leite bem cheias.</p>
-      <ul class="cards">
-        <li data-id="kelche-01" hidden><a href="../../pt/cartas/as-de-copas/"><img src="../../cards/pt/kelche-01.svg" alt="" width="700" height="1200" loading="lazy"><span>Ás de Copas</span></a></li>
-        <li data-id="kelche-02" hidden><a href="../../pt/cartas/dois-de-copas/"><img src="../../cards/pt/kelche-02.svg" alt="" width="700" height="1200" loading="lazy"><span>Dois de Copas</span></a></li>
-        <li data-id="kelche-03" hidden><a href="../../pt/cartas/tres-de-copas/"><img src="../../cards/pt/kelche-03.svg" alt="" width="700" height="1200" loading="lazy"><span>Três de Copas</span></a></li>
-        <li data-id="kelche-04" hidden><a href="../../pt/cartas/quatro-de-copas/"><img src="../../cards/pt/kelche-04.svg" alt="" width="700" height="1200" loading="lazy"><span>Quatro de Copas</span></a></li>
-        <li data-id="kelche-05" hidden><a href="../../pt/cartas/cinco-de-copas/"><img src="../../cards/pt/kelche-05.svg" alt="" width="700" height="1200" loading="lazy"><span>Cinco de Copas</span></a></li>
-        <li data-id="kelche-06" hidden><a href="../../pt/cartas/seis-de-copas/"><img src="../../cards/pt/kelche-06.svg" alt="" width="700" height="1200" loading="lazy"><span>Seis de Copas</span></a></li>
-        <li data-id="kelche-07" hidden><a href="../../pt/cartas/sete-de-copas/"><img src="../../cards/pt/kelche-07.svg" alt="" width="700" height="1200" loading="lazy"><span>Sete de Copas</span></a></li>
-        <li data-id="kelche-08" hidden><a href="../../pt/cartas/oito-de-copas/"><img src="../../cards/pt/kelche-08.svg" alt="" width="700" height="1200" loading="lazy"><span>Oito de Copas</span></a></li>
-        <li data-id="kelche-09" hidden><a href="../../pt/cartas/nove-de-copas/"><img src="../../cards/pt/kelche-09.svg" alt="" width="700" height="1200" loading="lazy"><span>Nove de Copas</span></a></li>
-        <li data-id="kelche-10" hidden><a href="../../pt/cartas/dez-de-copas/"><img src="../../cards/pt/kelche-10.svg" alt="" width="700" height="1200" loading="lazy"><span>Dez de Copas</span></a></li>
-        <li data-id="kelche-11" hidden><a href="../../pt/cartas/pajem-de-copas/"><img src="../../cards/pt/kelche-11.svg" alt="" width="700" height="1200" loading="lazy"><span>Pajem de Copas</span></a></li>
-        <li data-id="kelche-12" hidden><a href="../../pt/cartas/cavaleiro-de-copas/"><img src="../../cards/pt/kelche-12.svg" alt="" width="700" height="1200" loading="lazy"><span>Cavaleiro de Copas</span></a></li>
-        <li data-id="kelche-13" hidden><a href="../../pt/cartas/rainha-de-copas/"><img src="../../cards/pt/kelche-13.svg" alt="" width="700" height="1200" loading="lazy"><span>Rainha de Copas</span></a></li>
-        <li data-id="kelche-14" hidden><a href="../../pt/cartas/rei-de-copas/"><img src="../../cards/pt/kelche-14.svg" alt="" width="700" height="1200" loading="lazy"><span>Rei de Copas</span></a></li>
-      </ul>
-    </section>
-    <section class="suit" data-suit="schwerter" hidden>
-      <h2>Espadas</h2>
-      <p>Pensamentos, brigas e palavras claras.</p>
-      <ul class="cards">
-        <li data-id="schwerter-01" hidden><a href="../../pt/cartas/as-de-espadas/"><img src="../../cards/pt/schwerter-01.svg" alt="" width="700" height="1200" loading="lazy"><span>Ás de Espadas</span></a></li>
-        <li data-id="schwerter-02" hidden><a href="../../pt/cartas/dois-de-espadas/"><img src="../../cards/pt/schwerter-02.svg" alt="" width="700" height="1200" loading="lazy"><span>Dois de Espadas</span></a></li>
-        <li data-id="schwerter-03" hidden><a href="../../pt/cartas/tres-de-espadas/"><img src="../../cards/pt/schwerter-03.svg" alt="" width="700" height="1200" loading="lazy"><span>Três de Espadas</span></a></li>
-        <li data-id="schwerter-04" hidden><a href="../../pt/cartas/quatro-de-espadas/"><img src="../../cards/pt/schwerter-04.svg" alt="" width="700" height="1200" loading="lazy"><span>Quatro de Espadas</span></a></li>
-        <li data-id="schwerter-05" hidden><a href="../../pt/cartas/cinco-de-espadas/"><img src="../../cards/pt/schwerter-05.svg" alt="" width="700" height="1200" loading="lazy"><span>Cinco de Espadas</span></a></li>
-        <li data-id="schwerter-06" hidden><a href="../../pt/cartas/seis-de-espadas/"><img src="../../cards/pt/schwerter-06.svg" alt="" width="700" height="1200" loading="lazy"><span>Seis de Espadas</span></a></li>
-        <li data-id="schwerter-07" hidden><a href="../../pt/cartas/sete-de-espadas/"><img src="../../cards/pt/schwerter-07.svg" alt="" width="700" height="1200" loading="lazy"><span>Sete de Espadas</span></a></li>
-        <li data-id="schwerter-08" hidden><a href="../../pt/cartas/oito-de-espadas/"><img src="../../cards/pt/schwerter-08.svg" alt="" width="700" height="1200" loading="lazy"><span>Oito de Espadas</span></a></li>
-        <li data-id="schwerter-09" hidden><a href="../../pt/cartas/nove-de-espadas/"><img src="../../cards/pt/schwerter-09.svg" alt="" width="700" height="1200" loading="lazy"><span>Nove de Espadas</span></a></li>
-        <li data-id="schwerter-10" hidden><a href="../../pt/cartas/dez-de-espadas/"><img src="../../cards/pt/schwerter-10.svg" alt="" width="700" height="1200" loading="lazy"><span>Dez de Espadas</span></a></li>
-        <li data-id="schwerter-11" hidden><a href="../../pt/cartas/pajem-de-espadas/"><img src="../../cards/pt/schwerter-11.svg" alt="" width="700" height="1200" loading="lazy"><span>Pajem de Espadas</span></a></li>
-        <li data-id="schwerter-12" hidden><a href="../../pt/cartas/cavaleiro-de-espadas/"><img src="../../cards/pt/schwerter-12.svg" alt="" width="700" height="1200" loading="lazy"><span>Cavaleiro de Espadas</span></a></li>
-        <li data-id="schwerter-13" hidden><a href="../../pt/cartas/rainha-de-espadas/"><img src="../../cards/pt/schwerter-13.svg" alt="" width="700" height="1200" loading="lazy"><span>Rainha de Espadas</span></a></li>
-        <li data-id="schwerter-14" hidden><a href="../../pt/cartas/rei-de-espadas/"><img src="../../cards/pt/schwerter-14.svg" alt="" width="700" height="1200" loading="lazy"><span>Rei de Espadas</span></a></li>
-      </ul>
-    </section>
-    <section class="suit" data-suit="muenzen" hidden>
-      <h2>Ouros</h2>
-      <p>Dia a dia, trabalho e posses. Principalmente posses.</p>
-      <ul class="cards">
-        <li data-id="muenzen-01" hidden><a href="../../pt/cartas/as-de-ouros/"><img src="../../cards/pt/muenzen-01.svg" alt="" width="700" height="1200" loading="lazy"><span>Ás de Ouros</span></a></li>
-        <li data-id="muenzen-02" hidden><a href="../../pt/cartas/dois-de-ouros/"><img src="../../cards/pt/muenzen-02.svg" alt="" width="700" height="1200" loading="lazy"><span>Dois de Ouros</span></a></li>
-        <li data-id="muenzen-03" hidden><a href="../../pt/cartas/tres-de-ouros/"><img src="../../cards/pt/muenzen-03.svg" alt="" width="700" height="1200" loading="lazy"><span>Três de Ouros</span></a></li>
-        <li data-id="muenzen-04" hidden><a href="../../pt/cartas/quatro-de-ouros/"><img src="../../cards/pt/muenzen-04.svg" alt="" width="700" height="1200" loading="lazy"><span>Quatro de Ouros</span></a></li>
-        <li data-id="muenzen-05" hidden><a href="../../pt/cartas/cinco-de-ouros/"><img src="../../cards/pt/muenzen-05.svg" alt="" width="700" height="1200" loading="lazy"><span>Cinco de Ouros</span></a></li>
-        <li data-id="muenzen-06" hidden><a href="../../pt/cartas/seis-de-ouros/"><img src="../../cards/pt/muenzen-06.svg" alt="" width="700" height="1200" loading="lazy"><span>Seis de Ouros</span></a></li>
-        <li data-id="muenzen-07" hidden><a href="../../pt/cartas/sete-de-ouros/"><img src="../../cards/pt/muenzen-07.svg" alt="" width="700" height="1200" loading="lazy"><span>Sete de Ouros</span></a></li>
-        <li data-id="muenzen-08" hidden><a href="../../pt/cartas/oito-de-ouros/"><img src="../../cards/pt/muenzen-08.svg" alt="" width="700" height="1200" loading="lazy"><span>Oito de Ouros</span></a></li>
-        <li data-id="muenzen-09" hidden><a href="../../pt/cartas/nove-de-ouros/"><img src="../../cards/pt/muenzen-09.svg" alt="" width="700" height="1200" loading="lazy"><span>Nove de Ouros</span></a></li>
-        <li data-id="muenzen-10" hidden><a href="../../pt/cartas/dez-de-ouros/"><img src="../../cards/pt/muenzen-10.svg" alt="" width="700" height="1200" loading="lazy"><span>Dez de Ouros</span></a></li>
-        <li data-id="muenzen-11" hidden><a href="../../pt/cartas/pajem-de-ouros/"><img src="../../cards/pt/muenzen-11.svg" alt="" width="700" height="1200" loading="lazy"><span>Pajem de Ouros</span></a></li>
-        <li data-id="muenzen-12" hidden><a href="../../pt/cartas/cavaleiro-de-ouros/"><img src="../../cards/pt/muenzen-12.svg" alt="" width="700" height="1200" loading="lazy"><span>Cavaleiro de Ouros</span></a></li>
-        <li data-id="muenzen-13" hidden><a href="../../pt/cartas/rainha-de-ouros/"><img src="../../cards/pt/muenzen-13.svg" alt="" width="700" height="1200" loading="lazy"><span>Rainha de Ouros</span></a></li>
-        <li data-id="muenzen-14" hidden><a href="../../pt/cartas/rei-de-ouros/"><img src="../../cards/pt/muenzen-14.svg" alt="" width="700" height="1200" loading="lazy"><span>Rei de Ouros</span></a></li>
-      </ul>
-    </section>
-    <section id="diary" hidden>
-      <h2>Diário</h2>
-      <div class="months"></div>
-    </section>
+    <h1>O Tarô dos gatos mudou de endereço</h1>
+    <p>Agora ele está em felinopia.com.</p>
+    <p id="app" hidden>Este app ainda pertence ao endereço antigo. Abra o novo: o seu álbum, o seu diário e o seu gato vão junto, e lá está explicado como colocar o app de novo na tela inicial. Se não funcionar, copie o link e abra-o no seu navegador. Ele também contém as suas anotações, por isso não o compartilhe.</p>
+    <p><a class="button" id="open" href="https://felinopia.com/pt/album/" data-app="pt/app/">Ir para felinopia.com</a> <button id="copy" type="button" data-done="Link copiado" data-failed="Não foi possível copiar." hidden>Copiar link</button></p>
+    <p role="status"></p>
   </main>
-  <footer><p>Só para diversão. O gato não assume nenhuma responsabilidade.</p><p class="treat"><a href="https://ko-fi.com/florianschwarz46395" target="_blank" rel="noopener noreferrer"><img src="../../assets/treat-cat.svg" alt="" width="224" height="222"><span>Dê um petisco ao gato no Ko-&#8288;fi</span></a></p><p><a href="../../pt/aviso-legal/">Aviso legal</a> <a href="../../pt/privacidade/">Privacidade</a></p></footer>
 </body>
 </html>

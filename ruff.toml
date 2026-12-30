@@ -1,8 +1,0 @@
-# Zeichnungen sind bewusst dicht geschrieben. Geprüft wird auf echte Fehler, nicht auf Zeilenlängen.
-line-length = 400
-[lint]
-select = ["F", "E9", "B"]
-ignore = ["B905"]
-[lint.per-file-ignores]
-# Die Zeichnungen benutzen den ganzen Baukasten. Fehlt ein Name, scheitert der Bau.
-"tools/{basis,kit,majors,minors}.py" = ["F403", "F405"]

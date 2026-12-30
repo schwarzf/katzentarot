@@ -10,100 +10,23 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Tarot de gatos">
   <meta property="og:locale" content="es_ES">
-  <meta property="og:url" content="https://schwarzf.github.io/katzentarot/es/carta-del-ano/">
-  <meta property="og:image" content="https://schwarzf.github.io/katzentarot/assets/previews/es/katzentarot.jpg">
+  <meta property="og:url" content="https://felinopia.com/es/carta-del-ano/">
+  <meta property="og:image" content="https://felinopia.com/assets/previews/es/katzentarot.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="alternate" hreflang="de" href="https://schwarzf.github.io/katzentarot/jahreskarte/">
-  <link rel="alternate" hreflang="en" href="https://schwarzf.github.io/katzentarot/en/year-card/">
-  <link rel="alternate" hreflang="fr" href="https://schwarzf.github.io/katzentarot/fr/carte-de-l-annee/">
-  <link rel="alternate" hreflang="es" href="https://schwarzf.github.io/katzentarot/es/carta-del-ano/">
-  <link rel="alternate" hreflang="pt-BR" href="https://schwarzf.github.io/katzentarot/pt/carta-do-ano/">
-  <link rel="alternate" hreflang="it" href="https://schwarzf.github.io/katzentarot/it/carta-dell-anno/">
-  <link rel="alternate" hreflang="x-default" href="https://schwarzf.github.io/katzentarot/en/year-card/">
-  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
-  <link rel="manifest" href="../../assets/app-es.webmanifest">
-  <meta name="theme-color" content="#f1e8d4" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0b1222" media="(prefers-color-scheme: dark)">
-  <script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
-  <link rel="stylesheet" href="../../assets/style.css?v=1b8b1a1203">
-  <script src="../../assets/labels-es.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/deck-es.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/cat.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/days.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/years.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/sound.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/page.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/picture.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/share.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/occasions.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/rewards.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/draw.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/year.js?v=1b8b1a1203" defer></script>
+  <link rel="canonical" href="https://felinopia.com/es/carta-del-ano/">
+  <script src="../../umzug.js"></script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://felinopia.com/es/carta-del-ano/"></noscript>
+  <style>body{margin:0;padding:12vh 1.25rem;background:#f1e8d4;color:#15233f;font:1.1rem/1.6 system-ui,sans-serif;text-align:center}main{max-width:34rem;margin:auto}h1{line-height:1.2}a{color:inherit}.button,button{display:inline-block;margin:.4rem;padding:.7rem 1.2rem;border:1.5px solid #b98f45;border-radius:2rem;background:none;color:inherit;font:inherit;text-decoration:none;cursor:pointer}[hidden]{display:none}@media(prefers-color-scheme:dark){body{background:#0b1222;color:#f3e6c8}}</style>
 </head>
-<body data-base="../../" data-version="1b8b1a1203">
-  <header>
-    <nav class="menu" aria-label="Menú principal"><a href="../../es/" aria-current="true">Sacar carta</a><a href="../../es/album/">Álbum</a><a href="../../es/cartas/">Todas las cartas</a></nav>
-    <details class="languages"><summary aria-label="Idioma: Español (ES)" data-code="es"><span>Español</span></summary><div><a href="../../jahreskarte/" lang="de" hreflang="de">Deutsch</a><a href="../../en/year-card/" lang="en" hreflang="en">English</a><a href="../../fr/carte-de-l-annee/" lang="fr" hreflang="fr">Français</a><a href="../../pt/carta-do-ano/" lang="pt-BR" hreflang="pt-BR">Português</a><a href="../../it/carta-dell-anno/" lang="it" hreflang="it">Italiano</a></div></details>
-    <button id="theme" type="button" hidden></button>
-  </header>
+<body>
   <main>
-    <h1>Tu carta del año</h1>
-    <p class="lead">Una carta te acompaña todo el año. A partir de Navidad puedes sacar la del año siguiente.</p>
-    <noscript><p>Esta página necesita JavaScript para sacar cartas.</p></noscript>
-    <script>var early=[];function keepEarly(e){var p=e.target.closest('.pick');if(p&&early.indexOf(p)<0)early.push(p)}addEventListener('click',keepEarly)</script>
-    <p id="prompt" hidden>Solo se saca una vez. Elige tu carta.</p>
-    <div id="deck" role="group" aria-label="Cuatro cartas boca abajo">
-      <button class="pick" type="button" aria-label="Dar la vuelta a la carta 1"><img src="../../cards/back.svg" alt="" width="700" height="1200"></button>
-      <button class="pick" type="button" aria-label="Dar la vuelta a la carta 2"><img src="../../cards/back.svg" alt="" width="700" height="1200"></button>
-      <button class="pick" type="button" aria-label="Dar la vuelta a la carta 3"><img src="../../cards/back.svg" alt="" width="700" height="1200"></button>
-      <button class="pick" type="button" aria-label="Dar la vuelta a la carta 4"><img src="../../cards/back.svg" alt="" width="700" height="1200"></button>
-    </div>
-    <section id="reading" class="reading" hidden>
-      <div class="card"><img class="front" alt="" width="700" height="1200"><img class="back" src="../../cards/back.svg" alt="" width="700" height="1200"></div>
-      <div class="text">
-        <h2 tabindex="-1"></h2>
-        <blockquote></blockquote>
-        <p class="actions"><button id="share" type="button" data-label="Compartir carta">Compartir carta</button> <a href="../../es/album/">Ver el álbum</a></p>
-      <section id="sharing" aria-label="Compartir" hidden>
-        <img alt="" hidden>
-        <div>
-          <fieldset class="format"><legend>Formato</legend><label><input type="radio" name="format" value="story" checked><span>Historia</span></label><label><input type="radio" name="format" value="post"><span>Publicación</span></label></fieldset>
-          <label class="name" data-label="Mostrar «{name}» en la imagen y en el enlace" hidden><input type="checkbox" id="with-name" checked> <span></span></label>
-          <p class="actions"><button id="share-image" type="button" hidden>Compartir imagen</button> <a id="save-image" hidden>Guardar imagen</a> <button id="send-link" type="button" data-label="Compartir enlace">Compartir enlace</button></p>
-          <p id="platforms">Compartir en: <a target="_blank" rel="noopener noreferrer">WhatsApp</a> <a target="_blank" rel="noopener noreferrer">Facebook</a> <a target="_blank" rel="noopener noreferrer">Pinterest</a></p>
-          <p class="hint holding"></p>
-          <p class="hint" role="status"></p>
-          <p class="treat"><a href="https://ko-fi.com/florianschwarz46395" target="_blank" rel="noopener noreferrer"><img src="../../assets/treat-cat.svg" alt="" width="224" height="222"><span>Regálale una golosina al gato en Ko-&#8288;fi</span></a></p>
-        </div>
-      </section>
-        <p class="unsaved" hidden>Tu navegador no permite guardar datos, así que recuerda bien tu carta.</p>
-        <h3>Significado</h3>
-        <p class="detail"></p>
-        <h3>Tu pregunta para el año</h3>
-        <p class="question"></p>
-      </div>
-    </section>
-    <p class="sound"><button id="sound" type="button" hidden></button></p>
-    <aside class="own" data-slot="0" aria-labelledby="own-0">
-      <img src="../../assets/own-cat.svg" alt="" width="364" height="452">
-      <div>
-        <h2 id="own-0">Tu gato en las cartas</h2>
-        <p>Elige su pelaje, su patrón, su edad, sus ojos y su nombre. Después será el protagonista.</p>
-        <a href="../../es/mi-gato/">Crear tu gato</a>
-      </div>
-    </aside>
-    <section class="others">
-      <h2>Todavía más cartas</h2>
-      <ul>
-        <li><a href="../../es/quiz/">¿Qué carta es tu gato?</a> <span>Seis preguntas, una respuesta.</span></li>
-        <li><a href="../../es/cruz-celta/">Cruz celta</a> <span>Diez cartas para una gran pregunta.</span></li>
-        <li><a href="../../es/dos-gatos/">Dos gatos</a> <span>¿Cómo se llevan?</span></li>
-      </ul>
-    </section>
+    <h1>El Tarot de gatos se ha mudado</h1>
+    <p>Ahora lo encuentras en felinopia.com.</p>
+    <p id="app" hidden>Esta app todavía pertenece a la dirección antigua. Abre la nueva: tu álbum, tu diario y tu gato van contigo, y allí se explica cómo volver a poner la app en la pantalla de inicio. Si no funciona, copia el enlace y ábrelo en tu navegador. También contiene tus notas, así que no lo compartas.</p>
+    <p><a class="button" id="open" href="https://felinopia.com/es/carta-del-ano/" data-app="es/app/">Ir a felinopia.com</a> <button id="copy" type="button" data-done="Enlace copiado" data-failed="No se ha podido copiar." hidden>Copiar enlace</button></p>
+    <p role="status"></p>
   </main>
-  <footer><p>Solo para entretenerse. El gato no asume ninguna responsabilidad.</p><p class="treat"><a href="https://ko-fi.com/florianschwarz46395" target="_blank" rel="noopener noreferrer"><img src="../../assets/treat-cat.svg" alt="" width="224" height="222"><span>Regálale una golosina al gato en Ko-&#8288;fi</span></a></p><p><a href="../../es/aviso-legal/">Aviso legal</a> <a href="../../es/privacidad/">Privacidad</a></p></footer>
 </body>
 </html>

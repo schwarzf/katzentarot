@@ -10,105 +10,23 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Katzentarot">
   <meta property="og:locale" content="de_DE">
-  <meta property="og:url" content="https://schwarzf.github.io/katzentarot/erinnerung/">
-  <meta property="og:image" content="https://schwarzf.github.io/katzentarot/assets/previews/de/katzentarot.jpg">
+  <meta property="og:url" content="https://felinopia.com/erinnerung/">
+  <meta property="og:image" content="https://felinopia.com/assets/previews/de/katzentarot.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="alternate" hreflang="de" href="https://schwarzf.github.io/katzentarot/erinnerung/">
-  <link rel="alternate" hreflang="en" href="https://schwarzf.github.io/katzentarot/en/memorial/">
-  <link rel="alternate" hreflang="fr" href="https://schwarzf.github.io/katzentarot/fr/souvenir/">
-  <link rel="alternate" hreflang="es" href="https://schwarzf.github.io/katzentarot/es/recuerdo/">
-  <link rel="alternate" hreflang="pt-BR" href="https://schwarzf.github.io/katzentarot/pt/lembranca/">
-  <link rel="alternate" hreflang="it" href="https://schwarzf.github.io/katzentarot/it/ricordo/">
-  <link rel="alternate" hreflang="x-default" href="https://schwarzf.github.io/katzentarot/en/memorial/">
-  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
-  <link rel="manifest" href="../assets/app-de.webmanifest">
-  <meta name="theme-color" content="#f1e8d4" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0b1222" media="(prefers-color-scheme: dark)">
-  <script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
-  <link rel="stylesheet" href="../assets/style.css?v=1b8b1a1203">
-  <script src="../assets/labels-de.js?v=1b8b1a1203" defer></script>
-  <script src="../assets/cat.js?v=1b8b1a1203" defer></script>
-  <script src="../assets/page.js?v=1b8b1a1203" defer></script>
-  <script src="../assets/picture.js?v=1b8b1a1203" defer></script>
-  <script src="../assets/chooser.js?v=1b8b1a1203" defer></script>
-  <script src="../assets/memorial.js?v=1b8b1a1203" defer></script>
+  <link rel="canonical" href="https://felinopia.com/erinnerung/">
+  <script src="../umzug.js"></script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://felinopia.com/erinnerung/"></noscript>
+  <style>body{margin:0;padding:12vh 1.25rem;background:#f1e8d4;color:#15233f;font:1.1rem/1.6 system-ui,sans-serif;text-align:center}main{max-width:34rem;margin:auto}h1{line-height:1.2}a{color:inherit}.button,button{display:inline-block;margin:.4rem;padding:.7rem 1.2rem;border:1.5px solid #b98f45;border-radius:2rem;background:none;color:inherit;font:inherit;text-decoration:none;cursor:pointer}[hidden]{display:none}@media(prefers-color-scheme:dark){body{background:#0b1222;color:#f3e6c8}}</style>
 </head>
-<body data-base="../" data-version="1b8b1a1203" data-heading="In Erinnerung" data-alt="Erinnerungskarte" data-file="erinnerungskarte" data-failed="Das Bild ließ sich nicht erstellen. Prüf deine Internetverbindung und wähle noch einmal." data-unshared="Das Teilen hat nicht geklappt. Speichere das Bild und teile es von dort.">
-  <header>
-    <nav class="menu" aria-label="Hauptmenü"><a href="../">Karte ziehen</a><a href="../album/">Album</a><a href="../karten/">Alle Karten</a></nav>
-    <details class="languages"><summary aria-label="Sprache: Deutsch (DE)" data-code="de"><span>Deutsch</span></summary><div><a href="../en/memorial/" lang="en" hreflang="en">English</a><a href="../fr/souvenir/" lang="fr" hreflang="fr">Français</a><a href="../es/recuerdo/" lang="es" hreflang="es">Español</a><a href="../pt/lembranca/" lang="pt-BR" hreflang="pt-BR">Português</a><a href="../it/ricordo/" lang="it" hreflang="it">Italiano</a></div></details>
-    <button id="theme" type="button" hidden></button>
-  </header>
+<body>
   <main>
-    <h1>Erinnerungskarte</h1>
-    <p class="lead">Für eine Katze, die nicht mehr da ist.</p>
-    <noscript><p>Um die Karte zu gestalten, braucht diese Seite JavaScript.</p></noscript>
-    <div class="studio memorial" hidden>
-      <div class="stage"><img id="keepsake-picture" src="../cards/own/memorial.svg" alt="Erinnerungskarte" width="1080" height="1350"></div>
-      <form id="keepsake">
-        <label class="name" for="name">Name</label>
-        <input type="text" id="name" name="name" maxlength="16" autocomplete="off" spellcheck="false">
-        <label class="name" for="lifetime">Jahre <small>wenn du magst, zum Beispiel 2011 – 2026</small></label>
-        <input type="text" id="lifetime" name="years" maxlength="24" autocomplete="off" spellcheck="false">
-        <fieldset class="words">
-          <legend class="name">Ein Satz für sie</legend>
-          <label><input type="radio" name="line" value="Danke für jeden Tag mit dir." checked> <span>Danke für jeden Tag mit dir.</span></label>
-          <label><input type="radio" name="line" value="Dein Platz am Fenster bleibt deiner."> <span>Dein Platz am Fenster bleibt deiner.</span></label>
-          <label><input type="radio" name="line" value="Du fehlst."> <span>Du fehlst.</span></label>
-          <label><input type="radio" name="line" value="Schlaf gut."> <span>Schlaf gut.</span></label>
-          <label><input type="radio" name="line" value=""> <span>Eigene Worte</span></label>
-          <input type="text" name="own" maxlength="90" autocomplete="off" aria-label="Deine eigenen Worte">
-        </fieldset>
-        <fieldset class="coat">
-          <legend>Fell</legend>
-          <div class="options">
-            <label><input type="radio" name="coat" value="ginger"><span>Rot</span></label>
-            <label><input type="radio" name="coat" value="cream"><span>Creme</span></label>
-            <label><input type="radio" name="coat" value="brown"><span>Braun</span></label>
-            <label><input type="radio" name="coat" value="grey"><span>Grau</span></label>
-            <label><input type="radio" name="coat" value="black"><span>Schwarz</span></label>
-            <label><input type="radio" name="coat" value="white"><span>Weiß</span></label>
-          </div>
-        </fieldset>
-        <fieldset class="pattern">
-          <legend>Muster</legend>
-          <div class="options">
-            <label><input type="radio" name="pattern" value="plain"><span>Einfarbig</span></label>
-            <label><input type="radio" name="pattern" value="bib"><span>Weiße Brust</span></label>
-            <label><input type="radio" name="pattern" value="tabby"><span>Getigert</span></label>
-            <label><input type="radio" name="pattern" value="tabbybib"><span>Getigert mit Weiß</span></label>
-            <label><input type="radio" name="pattern" value="spotted"><span>Getupft</span></label>
-            <label><input type="radio" name="pattern" value="marbled"><span>Gestromt</span></label>
-            <label><input type="radio" name="pattern" value="patches"><span>Gescheckt</span></label>
-            <label><input type="radio" name="pattern" value="calico"><span>Dreifarbig</span></label>
-            <label><input type="radio" name="pattern" value="tortie"><span>Schildpatt</span></label>
-            <label><input type="radio" name="pattern" value="mask"><span>Dunkles Gesicht</span></label>
-          </div>
-        </fieldset>
-        <fieldset class="hair">
-          <legend>Felllänge</legend>
-          <div class="options">
-            <label><input type="radio" name="hair" value="short"><span>Kurzhaar</span></label>
-            <label><input type="radio" name="hair" value="long"><span>Langhaar</span></label>
-          </div>
-        </fieldset>
-        <fieldset class="age">
-          <legend>Alter</legend>
-          <div class="options">
-            <label><input type="radio" name="age" value="adult"><span>Erwachsen</span></label>
-            <label><input type="radio" name="age" value="kitten"><span>Kätzchen</span></label>
-          </div>
-        </fieldset>
-        <p class="actions"><button id="share-keepsake" type="button" hidden>Bild teilen</button> <a id="save-keepsake" class="waiting">Bild speichern</a></p>
-        <p class="hint" role="status"></p>
-        <p class="hint">Nichts davon wird gespeichert oder übertragen. Sichere das Bild, bevor du die Seite verlässt.</p>
-      </form>
-    </div>
-    <p class="comfort">Wenn die Trauer gerade zu schwer ist: Die Telefonseelsorge ist rund um die Uhr da, anonym und kostenlos, in Deutschland unter <a href="tel:08001110111">0800 1110111</a>.</p>
+    <h1>Das Katzentarot ist umgezogen</h1>
+    <p>Du findest es jetzt unter felinopia.com.</p>
+    <p id="app" hidden>Diese App gehört noch zur alten Adresse. Öffne die neue: Album, Tagebuch und deine Katze kommen mit, und dort steht, wie du die App wieder auf den Startbildschirm legst. Klappt das nicht, kopiere den Link und öffne ihn in deinem Browser. Er enthält auch deine Notizen, gib ihn deshalb nicht weiter.</p>
+    <p><a class="button" id="open" href="https://felinopia.com/erinnerung/" data-app="app/">Weiter zu felinopia.com</a> <button id="copy" type="button" data-done="Link kopiert" data-failed="Das Kopieren hat nicht geklappt." hidden>Link kopieren</button></p>
+    <p role="status"></p>
   </main>
-  <footer><p><a href="../impressum/">Impressum</a> <a href="../datenschutz/">Datenschutz</a></p></footer>
 </body>
 </html>

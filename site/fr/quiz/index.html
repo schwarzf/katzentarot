@@ -10,173 +10,23 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Tarot des chats">
   <meta property="og:locale" content="fr_FR">
-  <meta property="og:url" content="https://schwarzf.github.io/katzentarot/fr/quiz/">
-  <meta property="og:image" content="https://schwarzf.github.io/katzentarot/assets/previews/fr/katzentarot.jpg">
+  <meta property="og:url" content="https://felinopia.com/fr/quiz/">
+  <meta property="og:image" content="https://felinopia.com/assets/previews/fr/katzentarot.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="alternate" hreflang="de" href="https://schwarzf.github.io/katzentarot/quiz/">
-  <link rel="alternate" hreflang="en" href="https://schwarzf.github.io/katzentarot/en/quiz/">
-  <link rel="alternate" hreflang="fr" href="https://schwarzf.github.io/katzentarot/fr/quiz/">
-  <link rel="alternate" hreflang="es" href="https://schwarzf.github.io/katzentarot/es/quiz/">
-  <link rel="alternate" hreflang="pt-BR" href="https://schwarzf.github.io/katzentarot/pt/quiz/">
-  <link rel="alternate" hreflang="it" href="https://schwarzf.github.io/katzentarot/it/quiz/">
-  <link rel="alternate" hreflang="x-default" href="https://schwarzf.github.io/katzentarot/en/quiz/">
-  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
-  <link rel="manifest" href="../../assets/app-fr.webmanifest">
-  <meta name="theme-color" content="#f1e8d4" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0b1222" media="(prefers-color-scheme: dark)">
-  <script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
-  <link rel="stylesheet" href="../../assets/style.css?v=1b8b1a1203">
-  <script src="../../assets/labels-fr.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/deck-fr.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/cat.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/days.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/match.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/sound.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/page.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/picture.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/share.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/occasions.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/rewards.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/draw.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/quiz.js?v=1b8b1a1203" defer></script>
+  <link rel="canonical" href="https://felinopia.com/fr/quiz/">
+  <script src="../../umzug.js"></script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://felinopia.com/fr/quiz/"></noscript>
+  <style>body{margin:0;padding:12vh 1.25rem;background:#f1e8d4;color:#15233f;font:1.1rem/1.6 system-ui,sans-serif;text-align:center}main{max-width:34rem;margin:auto}h1{line-height:1.2}a{color:inherit}.button,button{display:inline-block;margin:.4rem;padding:.7rem 1.2rem;border:1.5px solid #b98f45;border-radius:2rem;background:none;color:inherit;font:inherit;text-decoration:none;cursor:pointer}[hidden]{display:none}@media(prefers-color-scheme:dark){body{background:#0b1222;color:#f3e6c8}}</style>
 </head>
-<body data-base="../../" data-version="1b8b1a1203">
-  <header>
-    <nav class="menu" aria-label="Menu principal"><a href="../../fr/" aria-current="true">Tirer une carte</a><a href="../../fr/album/">Album</a><a href="../../fr/cartes/">Toutes les cartes</a></nav>
-    <details class="languages"><summary aria-label="Langue: Français (FR)" data-code="fr"><span>Français</span></summary><div><a href="../../quiz/" lang="de" hreflang="de">Deutsch</a><a href="../../en/quiz/" lang="en" hreflang="en">English</a><a href="../../es/quiz/" lang="es" hreflang="es">Español</a><a href="../../pt/quiz/" lang="pt-BR" hreflang="pt-BR">Português</a><a href="../../it/quiz/" lang="it" hreflang="it">Italiano</a></div></details>
-    <button id="theme" type="button" hidden></button>
-  </header>
+<body>
   <main>
-    <h1>Quelle carte est ton chat ?</h1>
-    <p class="lead">Six questions sur ton chat. Il y répondrait sans doute autrement.</p>
-    <noscript><p>Cette page a besoin de JavaScript pour le quiz.</p></noscript>
-    <div id="quiz" data-mine="Mon chat est cette carte. Et le tien ?">
-      <section class="ask" data-weight="10" hidden>
-        <p class="day">Question 1 sur 6</p>
-        <h2 tabindex="-1">On sonne à la porte. Que fait ton chat ?</h2>
-        <div class="answers">
-          <button type="button">Il y est avant toi</button>
-          <button type="button">Il a disparu, sans doute sous le lit</button>
-          <button type="button">Il observe à bonne distance</button>
-          <button type="button">Il ne bouge pas</button>
-        </div>
-      </section>
-      <section class="ask" data-weight="9" hidden>
-        <p class="day">Question 2 sur 6</p>
-        <h2 tabindex="-1">Où as-tu le plus de chances de le trouver ?</h2>
-        <div class="answers">
-          <button type="button">Tout en haut, sur une armoire par exemple</button>
-          <button type="button">Sur toi ou juste à côté</button>
-          <button type="button">Dans un carton ou une cachette</button>
-          <button type="button">Là où il y a du soleil</button>
-        </div>
-      </section>
-      <section class="ask" data-weight="8" hidden>
-        <p class="day">Question 3 sur 6</p>
-        <h2 tabindex="-1">La gamelle est vide. Et maintenant ?</h2>
-        <div class="answers">
-          <button type="button">Il appelle jusqu’à ce que tu viennes</button>
-          <button type="button">Il s’assoit devant et te fixe</button>
-          <button type="button">Il règle le problème lui-même</button>
-          <button type="button">Il attend, tu finiras par le remarquer</button>
-        </div>
-      </section>
-      <section class="ask" data-weight="11" hidden>
-        <p class="day">Question 4 sur 6</p>
-        <h2 tabindex="-1">Il est trois heures du matin. Que fait-il ?</h2>
-        <div class="answers">
-          <button type="button">Il galope dans l’appartement</button>
-          <button type="button">Il dort dans ton lit</button>
-          <button type="button">Il regarde dehors, assis à la fenêtre</button>
-          <button type="button">Il fait sa ronde dans toutes les pièces</button>
-        </div>
-      </section>
-      <section class="ask" data-weight="7" hidden>
-        <p class="day">Question 5 sur 6</p>
-        <h2 tabindex="-1">Tu rapportes un nouveau jouet.</h2>
-        <div class="answers">
-          <button type="button">Il se jette dessus</button>
-          <button type="button">Il prend l’emballage</button>
-          <button type="button">Il l’observe d’abord un moment</button>
-          <button type="button">Il regarde le jouet, puis toi</button>
-        </div>
-      </section>
-      <section class="ask" data-weight="12" hidden>
-        <p class="day">Question 6 sur 6</p>
-        <h2 tabindex="-1">Que dit le plus souvent son regard ?</h2>
-        <div class="answers">
-          <button type="button">« Et si je fais tomber ça ? »</button>
-          <button type="button">« C’est bien que tu sois là. »</button>
-          <button type="button">« Je sais quelque chose que tu ignores. »</button>
-          <button type="button">« Tout ceci m’appartient. »</button>
-        </div>
-      </section>
-      <p class="actions" hidden><button id="back" type="button">Retour</button></p>
-    </div>
-    <section id="reading" class="reading" hidden>
-      <div class="card"><img class="front" alt="" width="700" height="1200"><img class="back" src="../../cards/back.svg" alt="" width="700" height="1200"></div>
-      <div class="text">
-        <p class="day">Le résultat</p>
-        <h2 tabindex="-1"></h2>
-        <p class="verdict" data-id="00-narr" data-answers="020010" hidden>Ton chat saute d’abord et regarde ensuite où il va atterrir. En général, ça marche, et sinon, c’était voulu.</p>
-        <p class="verdict" data-id="01-magier" data-answers="202002" hidden>Pour ton chat, une porte fermée n’est qu’une proposition. Tu ne sauras jamais comment il a atteint les friandises.</p>
-        <p class="verdict" data-id="02-hohepriesterin" data-answers="221222" hidden>Ton chat voit tout et ne dit rien. Parfois, il regarde juste derrière toi, et tu te retournes par précaution.</p>
-        <p class="verdict" data-id="03-herrscherin" data-answers="331133" hidden>Ton chat aime ce qui est chaud, doux et abondant. Le meilleur coussin est à lui, et n’a jamais été à toi.</p>
-        <p class="verdict" data-id="04-herrscher" data-answers="201333" hidden>Ton chat a des règles, et tu les respectes. De là-haut, il surveille tout, toi y compris.</p>
-        <p class="verdict" data-id="05-hierophant" data-answers="203122" hidden>Avec ton chat, chaque chose suit son ordre. Un repas servi cinq minutes trop tard est une atteinte à la tradition.</p>
-        <p class="verdict" data-id="06-liebende" data-answers="013111" hidden>Ton chat a fait son choix : c’est toi. Fini les moments de solitude aux toilettes.</p>
-        <p class="verdict" data-id="07-wagen" data-answers="020303" hidden>Ton chat a toujours un but et rarement des freins. Ce qui se trouve sur son chemin est dépassé ou renversé.</p>
-        <p class="verdict" data-id="08-kraft" data-answers="213101" hidden>Ton chat est doux et obtient quand même tout ce qu’il veut. Un lent clignement des yeux lui suffit.</p>
-        <p class="verdict" data-id="09-eremit" data-answers="123232" hidden>Ton chat aime être seul, de préférence près de toi. Les invités ont le droit de le regarder, mais pas de lui parler.</p>
-        <p class="verdict" data-id="10-rad" data-answers="032210" hidden>Avec ton chat, on ne sait jamais ce qui vient ensuite. Le plat préféré d’hier est une insulte aujourd’hui.</p>
-        <p class="verdict" data-id="11-gerechtigkeit" data-answers="201123" hidden>Ton chat retient qui lui doit encore quelque chose. Une friandise de moins, et tu en entendras parler.</p>
-        <p class="verdict" data-id="12-gehaengter" data-answers="303212" hidden>Ton chat se couche dans des positions qui pourraient t’inquiéter. Il va bien, il aime simplement voir le monde à l’envers.</p>
-        <p class="verdict" data-id="14-maessigkeit" data-answers="333121" hidden>Ton chat est le calme incarné. Quand il se couche à côté de toi, ta journée ralentit elle aussi.</p>
-        <p class="verdict" data-id="15-teufel" data-answers="202300" hidden>Ton chat sait parfaitement que c’est interdit. Il te regarde même en le faisant.</p>
-        <p class="verdict" data-id="16-turm" data-answers="002000" hidden>Là où ton chat est passé, plus rien n’est à sa place. Tu n’achètes plus que des verres en plastique.</p>
-        <p class="verdict" data-id="17-stern" data-answers="233211" hidden>Ton chat rend une mauvaise journée meilleure. Pour cela, il lui suffit d’être là et de ronronner.</p>
-        <p class="verdict" data-id="18-mond" data-answers="122220" hidden>La nuit, ton chat devient quelqu’un d’autre. Mieux vaut ne pas savoir ce qu’il voit dans ce coin sombre.</p>
-        <p class="verdict" data-id="19-sonne" data-answers="030001" hidden>Ton chat est de bonne humeur et la partage avec tout le monde. Personne ne lui reste étranger bien longtemps.</p>
-        <p class="verdict" data-id="20-gericht" data-answers="210023" hidden>Ton chat appelle, et tu te lèves. La grasse matinée du week-end a été supprimée depuis longtemps.</p>
-        <p class="verdict" data-id="21-welt" data-answers="033323" hidden>Ton chat a tout ce qu’il lui faut, et il le sait. Tu as le droit d’habiter chez lui.</p>
-        <blockquote></blockquote>
-        <p class="actions"><button id="share" type="button" data-label="Partager la carte">Partager la carte</button> <button id="again" type="button" data-again="Recommencer" data-yours="Et ton chat ?">Recommencer</button></p>
-      <section id="sharing" aria-label="Partager" hidden>
-        <img alt="" hidden>
-        <div>
-          <fieldset class="format"><legend>Format</legend><label><input type="radio" name="format" value="story" checked><span>Story</span></label><label><input type="radio" name="format" value="post"><span>Publication</span></label></fieldset>
-          <label class="name" data-label="Afficher « {name} » sur l’image et dans le lien" hidden><input type="checkbox" id="with-name" checked> <span></span></label>
-          <p class="actions"><button id="share-image" type="button" hidden>Partager l’image</button> <a id="save-image" hidden>Enregistrer l’image</a> <button id="send-link" type="button" data-label="Partager le lien">Partager le lien</button></p>
-          <p id="platforms">Partager sur: <a target="_blank" rel="noopener noreferrer">WhatsApp</a> <a target="_blank" rel="noopener noreferrer">Facebook</a> <a target="_blank" rel="noopener noreferrer">Pinterest</a></p>
-          <p class="hint holding"></p>
-          <p class="hint" role="status"></p>
-          <p class="treat"><a href="https://ko-fi.com/florianschwarz46395" target="_blank" rel="noopener noreferrer"><img src="../../assets/treat-cat.svg" alt="" width="224" height="222"><span>Offre une friandise au chat sur Ko-&#8288;fi</span></a></p>
-        </div>
-      </section>
-        <p><a class="more" href="../">En savoir plus sur cette carte</a></p>
-      </div>
-    </section>
-    <p class="sound"><button id="sound" type="button" hidden></button></p>
-    <aside class="own" data-slot="0" aria-labelledby="own-0">
-      <img src="../../assets/own-cat.svg" alt="" width="364" height="452">
-      <div>
-        <h2 id="own-0">Ton chat sur les cartes</h2>
-        <p>Choisis son pelage, ses motifs, son âge, ses yeux et son nom. Il jouera ensuite le rôle principal.</p>
-        <a href="../../fr/mon-chat/">Créer ton chat</a>
-      </div>
-    </aside>
-    <section class="others">
-      <h2>Encore plus de cartes</h2>
-      <ul>
-        <li><a href="../../fr/croix-celtique/">Croix celtique</a> <span>Dix cartes pour une grande question.</span></li>
-        <li><a href="../../fr/deux-chats/">Deux chats</a> <span>S’entendent-ils bien ?</span></li>
-        <li><a href="../../fr/carte-de-l-annee/">Carte de l’année</a> <span>Une carte pour toute l’année.</span></li>
-      </ul>
-    </section>
+    <h1>Le Tarot des chats a déménagé</h1>
+    <p>Tu le trouves maintenant sur felinopia.com.</p>
+    <p id="app" hidden>Cette app est encore liée à l’ancienne adresse. Ouvre la nouvelle : ton album, ton journal et ton chat te suivent, et tu y verras comment remettre l’app sur ton écran d’accueil. Si cela ne marche pas, copie le lien et ouvre-le dans ton navigateur. Il contient aussi tes notes, ne le transmets donc à personne.</p>
+    <p><a class="button" id="open" href="https://felinopia.com/fr/quiz/" data-app="fr/app/">Continuer vers felinopia.com</a> <button id="copy" type="button" data-done="Lien copié" data-failed="La copie n’a pas fonctionné." hidden>Copier le lien</button></p>
+    <p role="status"></p>
   </main>
-  <footer><p>Pour le plaisir uniquement. Le chat décline toute responsabilité.</p><p class="treat"><a href="https://ko-fi.com/florianschwarz46395" target="_blank" rel="noopener noreferrer"><img src="../../assets/treat-cat.svg" alt="" width="224" height="222"><span>Offre une friandise au chat sur Ko-&#8288;fi</span></a></p><p><a href="../../fr/mentions-legales/">Mentions légales</a> <a href="../../fr/confidentialite/">Confidentialité</a></p></footer>
 </body>
 </html>

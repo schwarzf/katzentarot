@@ -10,77 +10,23 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Tarot des chats">
   <meta property="og:locale" content="fr_FR">
-  <meta property="og:url" content="https://schwarzf.github.io/katzentarot/fr/app/">
-  <meta property="og:image" content="https://schwarzf.github.io/katzentarot/assets/previews/fr/katzentarot.jpg">
+  <meta property="og:url" content="https://felinopia.com/fr/app/">
+  <meta property="og:image" content="https://felinopia.com/assets/previews/fr/katzentarot.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="alternate" hreflang="de" href="https://schwarzf.github.io/katzentarot/app/">
-  <link rel="alternate" hreflang="en" href="https://schwarzf.github.io/katzentarot/en/app/">
-  <link rel="alternate" hreflang="fr" href="https://schwarzf.github.io/katzentarot/fr/app/">
-  <link rel="alternate" hreflang="es" href="https://schwarzf.github.io/katzentarot/es/app/">
-  <link rel="alternate" hreflang="pt-BR" href="https://schwarzf.github.io/katzentarot/pt/app/">
-  <link rel="alternate" hreflang="it" href="https://schwarzf.github.io/katzentarot/it/app/">
-  <link rel="alternate" hreflang="x-default" href="https://schwarzf.github.io/katzentarot/en/app/">
-  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
-  <link rel="manifest" href="../../assets/app-fr.webmanifest">
-  <meta name="theme-color" content="#f1e8d4" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0b1222" media="(prefers-color-scheme: dark)">
-  <script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
-  <link rel="stylesheet" href="../../assets/style.css?v=1b8b1a1203">
-  <script src="../../assets/labels-fr.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/deck-fr.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/days.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/years.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/notes.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/page.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/backup.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/app.js?v=1b8b1a1203" defer></script>
+  <link rel="canonical" href="https://felinopia.com/fr/app/">
+  <script src="../../umzug.js"></script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://felinopia.com/fr/app/"></noscript>
+  <style>body{margin:0;padding:12vh 1.25rem;background:#f1e8d4;color:#15233f;font:1.1rem/1.6 system-ui,sans-serif;text-align:center}main{max-width:34rem;margin:auto}h1{line-height:1.2}a{color:inherit}.button,button{display:inline-block;margin:.4rem;padding:.7rem 1.2rem;border:1.5px solid #b98f45;border-radius:2rem;background:none;color:inherit;font:inherit;text-decoration:none;cursor:pointer}[hidden]{display:none}@media(prefers-color-scheme:dark){body{background:#0b1222;color:#f3e6c8}}</style>
 </head>
-<body data-base="../../" data-version="1b8b1a1203">
-  <header>
-    <nav class="menu" aria-label="Menu principal"><a href="../../fr/">Tirer une carte</a><a href="../../fr/album/">Album</a><a href="../../fr/cartes/">Toutes les cartes</a></nav>
-    <details class="languages"><summary aria-label="Langue: Français (FR)" data-code="fr"><span>Français</span></summary><div><a href="../../app/" lang="de" hreflang="de">Deutsch</a><a href="../../en/app/" lang="en" hreflang="en">English</a><a href="../../es/app/" lang="es" hreflang="es">Español</a><a href="../../pt/app/" lang="pt-BR" hreflang="pt-BR">Português</a><a href="../../it/app/" lang="it" hreflang="it">Italiano</a></div></details>
-    <button id="theme" type="button" hidden></button>
-  </header>
+<body>
   <main>
-    <article class="prose guide">
-      <h1>App et rappel</h1>
-      <p>Garde ta carte du jour à portée de doigt. Gratuit, sans app store ni inscription.</p>
-      <p id="inside" hidden>Tu es déjà dans l’app. Tu peux quand même configurer un rappel ici.</p>
-      <section id="setup">
-        <h2>Sur l’écran d’accueil</h2>
-        <p id="install" class="actions" hidden><button type="button">Installer l’app</button></p>
-        <h3>iPhone et iPad</h3>
-        <ol>
-          <li class="filled" id="by-link" hidden>Copie d’abord le lien avec ton album et tes notes. L’app a sa propre mémoire et serait vide au départ.<p class="actions"><button id="take" type="button" data-label="Copier le lien de l’album">Copier le lien de l’album</button></p></li>
-          <li class="filled" id="by-file" hidden>Enregistre d’abord ton album et tes notes dans un fichier. L’app a sa propre mémoire et serait vide au départ.<p class="actions"><button id="take-file" type="button">Enregistrer dans un fichier</button></p></li>
-          <li>Ouvre cette page dans Safari et touche « Partager », parfois caché derrière les trois points. Choisis « Sur l’écran d’accueil ». Laisse l’option qui l’ouvre comme app web activée.</li>
-          <li class="filled" hidden>Ouvre la nouvelle icône. Va dans « Album », ouvre « Sauvegarder l’album et le journal » et charges-y le lien ou le fichier.</li>
-        </ol>
-        <div id="missing">
-          <h4>« Sur l’écran d’accueil » n’apparaît pas ?</h4>
-          <p>Si tu as ouvert le lien depuis une autre app, comme WhatsApp ou Instagram, tu es souvent encore dans le navigateur de cette app. Ouvre alors d’abord la page dans Safari : touche la boussole ou saisis l’adresse dans Safari.</p>
-          <p>Dans Safari, l’option se trouve plus bas dans le menu de partage, parfois seulement après avoir affiché la suite. Si elle n’y est pas non plus, touche tout en bas « Modifier les actions » et ajoute-la.</p>
-        </div>
-        <p>Si tu as créé ton propre chat, il faut le composer une nouvelle fois dans l’app.</p>
-        <h3>Android</h3>
-        <ol>
-          <li>Ouvre cette page dans Chrome et touche les trois points en haut à droite.</li>
-          <li>Choisis « Ajouter à l’écran d’accueil », puis « Installer ». Sur les appareils Samsung, tu as le choix entre installer et créer un raccourci. Choisis « Installer », et le Tarot des chats s’ouvrira comme une vraie app.</li>
-        </ol>
-        <p>Ton album et ton chat s’y trouvent déjà.</p>
-      </section>
-      <section>
-        <h2>Rappel quotidien</h2>
-        <p>Une entrée quotidienne dans ton agenda te rappelle ta carte. Tu n’as pas besoin de compte et tu ne recevras aucun e-mail.</p>
-        <p class="when" hidden><label for="time">Heure</label> <select id="time"><option value="0600">6:00</option><option value="0630">6:30</option><option value="0700">7:00</option><option value="0730">7:30</option><option value="0800" selected>8:00</option><option value="0830">8:30</option><option value="0900">9:00</option><option value="0930">9:30</option><option value="1000">10:00</option><option value="1030">10:30</option><option value="1100">11:00</option><option value="1130">11:30</option><option value="1200">12:00</option><option value="1230">12:30</option><option value="1300">13:00</option><option value="1330">13:30</option><option value="1400">14:00</option><option value="1430">14:30</option><option value="1500">15:00</option><option value="1530">15:30</option><option value="1600">16:00</option><option value="1630">16:30</option><option value="1700">17:00</option><option value="1730">17:30</option><option value="1800">18:00</option><option value="1830">18:30</option><option value="1900">19:00</option><option value="1930">19:30</option><option value="2000">20:00</option><option value="2030">20:30</option><option value="2100">21:00</option><option value="2130">21:30</option><option value="2200">22:00</option></select></p>
-        <p class="actions"><a id="remind" href="rappel/0800.ics">Ajouter à l’agenda</a></p>
-        <p>Ton appareil demande s’il doit ajouter l’événement. S’il télécharge plutôt un fichier, ouvre-le. Si rien ne se passe dans l’app sur iPhone, ouvre cette page dans Safari. Pour arrêter le rappel, supprime la série d’événements dans ton agenda.</p>
-      </section>
-    </article>
+    <h1>Le Tarot des chats a déménagé</h1>
+    <p>Tu le trouves maintenant sur felinopia.com.</p>
+    <p id="app" hidden>Cette app est encore liée à l’ancienne adresse. Ouvre la nouvelle : ton album, ton journal et ton chat te suivent, et tu y verras comment remettre l’app sur ton écran d’accueil. Si cela ne marche pas, copie le lien et ouvre-le dans ton navigateur. Il contient aussi tes notes, ne le transmets donc à personne.</p>
+    <p><a class="button" id="open" href="https://felinopia.com/fr/app/" data-app="fr/app/">Continuer vers felinopia.com</a> <button id="copy" type="button" data-done="Lien copié" data-failed="La copie n’a pas fonctionné." hidden>Copier le lien</button></p>
+    <p role="status"></p>
   </main>
-  <footer><p>Pour le plaisir uniquement. Le chat décline toute responsabilité.</p><p class="treat"><a href="https://ko-fi.com/florianschwarz46395" target="_blank" rel="noopener noreferrer"><img src="../../assets/treat-cat.svg" alt="" width="224" height="222"><span>Offre une friandise au chat sur Ko-&#8288;fi</span></a></p><p><a href="../../fr/mentions-legales/">Mentions légales</a> <a href="../../fr/confidentialite/">Confidentialité</a></p></footer>
 </body>
 </html>

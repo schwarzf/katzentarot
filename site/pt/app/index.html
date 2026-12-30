@@ -10,77 +10,23 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Tarô dos gatos">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:url" content="https://schwarzf.github.io/katzentarot/pt/app/">
-  <meta property="og:image" content="https://schwarzf.github.io/katzentarot/assets/previews/pt/katzentarot.jpg">
+  <meta property="og:url" content="https://felinopia.com/pt/app/">
+  <meta property="og:image" content="https://felinopia.com/assets/previews/pt/katzentarot.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="alternate" hreflang="de" href="https://schwarzf.github.io/katzentarot/app/">
-  <link rel="alternate" hreflang="en" href="https://schwarzf.github.io/katzentarot/en/app/">
-  <link rel="alternate" hreflang="fr" href="https://schwarzf.github.io/katzentarot/fr/app/">
-  <link rel="alternate" hreflang="es" href="https://schwarzf.github.io/katzentarot/es/app/">
-  <link rel="alternate" hreflang="pt-BR" href="https://schwarzf.github.io/katzentarot/pt/app/">
-  <link rel="alternate" hreflang="it" href="https://schwarzf.github.io/katzentarot/it/app/">
-  <link rel="alternate" hreflang="x-default" href="https://schwarzf.github.io/katzentarot/en/app/">
-  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
-  <link rel="manifest" href="../../assets/app-pt.webmanifest">
-  <meta name="theme-color" content="#f1e8d4" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0b1222" media="(prefers-color-scheme: dark)">
-  <script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
-  <link rel="stylesheet" href="../../assets/style.css?v=1b8b1a1203">
-  <script src="../../assets/labels-pt.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/deck-pt.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/days.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/years.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/notes.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/page.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/backup.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/app.js?v=1b8b1a1203" defer></script>
+  <link rel="canonical" href="https://felinopia.com/pt/app/">
+  <script src="../../umzug.js"></script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://felinopia.com/pt/app/"></noscript>
+  <style>body{margin:0;padding:12vh 1.25rem;background:#f1e8d4;color:#15233f;font:1.1rem/1.6 system-ui,sans-serif;text-align:center}main{max-width:34rem;margin:auto}h1{line-height:1.2}a{color:inherit}.button,button{display:inline-block;margin:.4rem;padding:.7rem 1.2rem;border:1.5px solid #b98f45;border-radius:2rem;background:none;color:inherit;font:inherit;text-decoration:none;cursor:pointer}[hidden]{display:none}@media(prefers-color-scheme:dark){body{background:#0b1222;color:#f3e6c8}}</style>
 </head>
-<body data-base="../../" data-version="1b8b1a1203">
-  <header>
-    <nav class="menu" aria-label="Menu principal"><a href="../../pt/">Tirar carta</a><a href="../../pt/album/">Álbum</a><a href="../../pt/cartas/">Todas as cartas</a></nav>
-    <details class="languages"><summary aria-label="Idioma: Português (PT)" data-code="pt"><span>Português</span></summary><div><a href="../../app/" lang="de" hreflang="de">Deutsch</a><a href="../../en/app/" lang="en" hreflang="en">English</a><a href="../../fr/app/" lang="fr" hreflang="fr">Français</a><a href="../../es/app/" lang="es" hreflang="es">Español</a><a href="../../it/app/" lang="it" hreflang="it">Italiano</a></div></details>
-    <button id="theme" type="button" hidden></button>
-  </header>
+<body>
   <main>
-    <article class="prose guide">
-      <h1>App e lembrete</h1>
-      <p>Deixe a sua carta do dia a um toque de distância. Grátis, sem loja de aplicativos e sem cadastro.</p>
-      <p id="inside" hidden>Você já está no app. Mesmo assim, dá para configurar um lembrete aqui.</p>
-      <section id="setup">
-        <h2>Na tela inicial</h2>
-        <p id="install" class="actions" hidden><button type="button">Instalar app</button></p>
-        <h3>iPhone e iPad</h3>
-        <ol>
-          <li class="filled" id="by-link" hidden>Copie primeiro o link com o seu álbum e as suas anotações. O app tem a própria memória e, sem isso, começaria vazio.<p class="actions"><button id="take" type="button" data-label="Copiar link do álbum">Copiar link do álbum</button></p></li>
-          <li class="filled" id="by-file" hidden>Salve primeiro o seu álbum e as suas anotações em um arquivo. O app tem a própria memória e, sem isso, começaria vazio.<p class="actions"><button id="take-file" type="button">Salvar em um arquivo</button></p></li>
-          <li>Abra esta página no Safari e toque em “Compartilhar”, que às vezes fica atrás dos três pontos. Escolha “Adicionar à Tela de Início”. Deixe ativada a opção de abrir como app web.</li>
-          <li class="filled" hidden>Abra o novo ícone. Vá em “Álbum”, abra “Fazer backup do álbum e do diário” e carregue ali o link ou o arquivo.</li>
-        </ol>
-        <div id="missing">
-          <h4>“Adicionar à Tela de Início” não aparece?</h4>
-          <p>Se você abriu o link em outro app, como WhatsApp ou Instagram, muitas vezes ainda está no navegador desse app. Nesse caso, abra primeiro a página no Safari: toque na bússola ou digite o endereço no Safari.</p>
-          <p>No Safari, a opção fica mais abaixo no menu de compartilhamento, às vezes só depois de mostrar o restante. Se também não estiver ali, toque em “Editar Ações” bem no final e adicione.</p>
-        </div>
-        <p>Se você criou o seu próprio gato, vai precisar montá-lo de novo no app.</p>
-        <h3>Android</h3>
-        <ol>
-          <li>Abra esta página no Chrome e toque nos três pontos no canto superior direito.</li>
-          <li>Escolha a opção de adicionar à tela inicial e depois “Instalar”. Em aparelhos Samsung, dá para escolher entre instalar e criar um atalho. Escolha “Instalar”, e o Tarô dos gatos vai abrir como um app próprio.</li>
-        </ol>
-        <p>O seu álbum e o seu gato já vão estar lá.</p>
-      </section>
-      <section>
-        <h2>Lembrete diário</h2>
-        <p>Um evento diário na sua agenda lembra você da carta. Não é preciso ter conta, e você não vai receber e-mails.</p>
-        <p class="when" hidden><label for="time">Horário</label> <select id="time"><option value="0600">6:00</option><option value="0630">6:30</option><option value="0700">7:00</option><option value="0730">7:30</option><option value="0800" selected>8:00</option><option value="0830">8:30</option><option value="0900">9:00</option><option value="0930">9:30</option><option value="1000">10:00</option><option value="1030">10:30</option><option value="1100">11:00</option><option value="1130">11:30</option><option value="1200">12:00</option><option value="1230">12:30</option><option value="1300">13:00</option><option value="1330">13:30</option><option value="1400">14:00</option><option value="1430">14:30</option><option value="1500">15:00</option><option value="1530">15:30</option><option value="1600">16:00</option><option value="1630">16:30</option><option value="1700">17:00</option><option value="1730">17:30</option><option value="1800">18:00</option><option value="1830">18:30</option><option value="1900">19:00</option><option value="1930">19:30</option><option value="2000">20:00</option><option value="2030">20:30</option><option value="2100">21:00</option><option value="2130">21:30</option><option value="2200">22:00</option></select></p>
-        <p class="actions"><a id="remind" href="lembrete/0800.ics">Adicionar à agenda</a></p>
-        <p>O seu aparelho pergunta se deve adicionar o evento. Se em vez disso ele baixar um arquivo, abra esse arquivo. Se nada acontecer no app do iPhone, abra esta página no Safari. Para cancelar o lembrete, apague a série de eventos da sua agenda.</p>
-      </section>
-    </article>
+    <h1>O Tarô dos gatos mudou de endereço</h1>
+    <p>Agora ele está em felinopia.com.</p>
+    <p id="app" hidden>Este app ainda pertence ao endereço antigo. Abra o novo: o seu álbum, o seu diário e o seu gato vão junto, e lá está explicado como colocar o app de novo na tela inicial. Se não funcionar, copie o link e abra-o no seu navegador. Ele também contém as suas anotações, por isso não o compartilhe.</p>
+    <p><a class="button" id="open" href="https://felinopia.com/pt/app/" data-app="pt/app/">Ir para felinopia.com</a> <button id="copy" type="button" data-done="Link copiado" data-failed="Não foi possível copiar." hidden>Copiar link</button></p>
+    <p role="status"></p>
   </main>
-  <footer><p>Só para diversão. O gato não assume nenhuma responsabilidade.</p><p class="treat"><a href="https://ko-fi.com/florianschwarz46395" target="_blank" rel="noopener noreferrer"><img src="../../assets/treat-cat.svg" alt="" width="224" height="222"><span>Dê um petisco ao gato no Ko-&#8288;fi</span></a></p><p><a href="../../pt/aviso-legal/">Aviso legal</a> <a href="../../pt/privacidade/">Privacidade</a></p></footer>
 </body>
 </html>

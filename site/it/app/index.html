@@ -10,77 +10,23 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Tarocchi dei gatti">
   <meta property="og:locale" content="it_IT">
-  <meta property="og:url" content="https://schwarzf.github.io/katzentarot/it/app/">
-  <meta property="og:image" content="https://schwarzf.github.io/katzentarot/assets/previews/it/katzentarot.jpg">
+  <meta property="og:url" content="https://felinopia.com/it/app/">
+  <meta property="og:image" content="https://felinopia.com/assets/previews/it/katzentarot.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="alternate" hreflang="de" href="https://schwarzf.github.io/katzentarot/app/">
-  <link rel="alternate" hreflang="en" href="https://schwarzf.github.io/katzentarot/en/app/">
-  <link rel="alternate" hreflang="fr" href="https://schwarzf.github.io/katzentarot/fr/app/">
-  <link rel="alternate" hreflang="es" href="https://schwarzf.github.io/katzentarot/es/app/">
-  <link rel="alternate" hreflang="pt-BR" href="https://schwarzf.github.io/katzentarot/pt/app/">
-  <link rel="alternate" hreflang="it" href="https://schwarzf.github.io/katzentarot/it/app/">
-  <link rel="alternate" hreflang="x-default" href="https://schwarzf.github.io/katzentarot/en/app/">
-  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
-  <link rel="manifest" href="../../assets/app-it.webmanifest">
-  <meta name="theme-color" content="#f1e8d4" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0b1222" media="(prefers-color-scheme: dark)">
-  <script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
-  <link rel="stylesheet" href="../../assets/style.css?v=1b8b1a1203">
-  <script src="../../assets/labels-it.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/deck-it.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/days.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/years.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/notes.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/page.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/backup.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/app.js?v=1b8b1a1203" defer></script>
+  <link rel="canonical" href="https://felinopia.com/it/app/">
+  <script src="../../umzug.js"></script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://felinopia.com/it/app/"></noscript>
+  <style>body{margin:0;padding:12vh 1.25rem;background:#f1e8d4;color:#15233f;font:1.1rem/1.6 system-ui,sans-serif;text-align:center}main{max-width:34rem;margin:auto}h1{line-height:1.2}a{color:inherit}.button,button{display:inline-block;margin:.4rem;padding:.7rem 1.2rem;border:1.5px solid #b98f45;border-radius:2rem;background:none;color:inherit;font:inherit;text-decoration:none;cursor:pointer}[hidden]{display:none}@media(prefers-color-scheme:dark){body{background:#0b1222;color:#f3e6c8}}</style>
 </head>
-<body data-base="../../" data-version="1b8b1a1203">
-  <header>
-    <nav class="menu" aria-label="Menu principale"><a href="../../it/">Pesca carta</a><a href="../../it/album/">Album</a><a href="../../it/carte/">Tutte le carte</a></nav>
-    <details class="languages"><summary aria-label="Lingua: Italiano (IT)" data-code="it"><span>Italiano</span></summary><div><a href="../../app/" lang="de" hreflang="de">Deutsch</a><a href="../../en/app/" lang="en" hreflang="en">English</a><a href="../../fr/app/" lang="fr" hreflang="fr">Français</a><a href="../../es/app/" lang="es" hreflang="es">Español</a><a href="../../pt/app/" lang="pt-BR" hreflang="pt-BR">Português</a></div></details>
-    <button id="theme" type="button" hidden></button>
-  </header>
+<body>
   <main>
-    <article class="prose guide">
-      <h1>App e promemoria</h1>
-      <p>La tua carta del giorno a portata di tocco. Gratis, senza app store e senza registrazione.</p>
-      <p id="inside" hidden>Sei già nell’app. Qui puoi comunque impostare un promemoria.</p>
-      <section id="setup">
-        <h2>Nella schermata Home</h2>
-        <p id="install" class="actions" hidden><button type="button">Installa app</button></p>
-        <h3>iPhone e iPad</h3>
-        <ol>
-          <li class="filled" id="by-link" hidden>Copia prima il link con il tuo album e le tue note. L’app ha una memoria propria e altrimenti partirebbe vuota.<p class="actions"><button id="take" type="button" data-label="Copia link dell’album">Copia link dell’album</button></p></li>
-          <li class="filled" id="by-file" hidden>Salva prima il tuo album e le tue note in un file. L’app ha una memoria propria e altrimenti partirebbe vuota.<p class="actions"><button id="take-file" type="button">Salva in un file</button></p></li>
-          <li>Apri questa pagina in Safari e tocca «Condividi», che a volte si trova dietro i tre puntini. Scegli «Aggiungi alla schermata Home». Lascia attiva l’opzione per aprirla come app web.</li>
-          <li class="filled" hidden>Apri la nuova icona. Vai su «Album», apri «Fai un backup di album e diario» e carica lì il link o il file.</li>
-        </ol>
-        <div id="missing">
-          <h4>«Aggiungi alla schermata Home» non compare?</h4>
-          <p>Se hai aperto il link da un’altra app, come WhatsApp o Instagram, spesso ti trovi ancora nel browser di quell’app. Apri allora prima la pagina in Safari: tocca la bussola oppure scrivi l’indirizzo in Safari.</p>
-          <p>In Safari l’opzione si trova più in basso nel menu di condivisione, a volte solo dopo averlo espanso. Se non c’è nemmeno lì, tocca «Modifica azioni» in fondo e aggiungila.</p>
-        </div>
-        <p>Se hai creato il tuo gatto, nell’app devi comporlo un’altra volta.</p>
-        <h3>Android</h3>
-        <ol>
-          <li>Apri questa pagina in Chrome e tocca i tre puntini in alto a destra.</li>
-          <li>Scegli l’opzione per aggiungerla alla schermata Home e poi «Installa». Sui dispositivi Samsung puoi scegliere tra installare e creare una scorciatoia. Scegli «Installa», e i Tarocchi dei gatti si apriranno come un’app vera e propria.</li>
-        </ol>
-        <p>Il tuo album e il tuo gatto saranno già lì.</p>
-      </section>
-      <section>
-        <h2>Promemoria quotidiano</h2>
-        <p>Un evento quotidiano nel calendario ti ricorda la tua carta. Non ti serve un account e non riceverai e-mail.</p>
-        <p class="when" hidden><label for="time">Ora</label> <select id="time"><option value="0600">6:00</option><option value="0630">6:30</option><option value="0700">7:00</option><option value="0730">7:30</option><option value="0800" selected>8:00</option><option value="0830">8:30</option><option value="0900">9:00</option><option value="0930">9:30</option><option value="1000">10:00</option><option value="1030">10:30</option><option value="1100">11:00</option><option value="1130">11:30</option><option value="1200">12:00</option><option value="1230">12:30</option><option value="1300">13:00</option><option value="1330">13:30</option><option value="1400">14:00</option><option value="1430">14:30</option><option value="1500">15:00</option><option value="1530">15:30</option><option value="1600">16:00</option><option value="1630">16:30</option><option value="1700">17:00</option><option value="1730">17:30</option><option value="1800">18:00</option><option value="1830">18:30</option><option value="1900">19:00</option><option value="1930">19:30</option><option value="2000">20:00</option><option value="2030">20:30</option><option value="2100">21:00</option><option value="2130">21:30</option><option value="2200">22:00</option></select></p>
-        <p class="actions"><a id="remind" href="promemoria/0800.ics">Aggiungi al calendario</a></p>
-        <p>Il tuo dispositivo chiede se aggiungere l’evento. Se invece scarica un file, aprilo. Se nell’app su iPhone non succede nulla, apri questa pagina in Safari. Per annullare il promemoria, cancella la serie di eventi dal calendario.</p>
-      </section>
-    </article>
+    <h1>I Tarocchi dei gatti hanno traslocato</h1>
+    <p>Ora li trovi su felinopia.com.</p>
+    <p id="app" hidden>Questa app appartiene ancora al vecchio indirizzo. Apri quello nuovo: il tuo album, il tuo diario e il tuo gatto ti seguono, e lì trovi come rimettere l’app nella schermata Home. Se non funziona, copia il link e aprilo nel tuo browser. Contiene anche le tue note, quindi non condividerlo.</p>
+    <p><a class="button" id="open" href="https://felinopia.com/it/app/" data-app="it/app/">Vai a felinopia.com</a> <button id="copy" type="button" data-done="Link copiato" data-failed="Non è stato possibile copiare." hidden>Copia link</button></p>
+    <p role="status"></p>
   </main>
-  <footer><p>Solo per divertimento. Il gatto declina ogni responsabilità.</p><p class="treat"><a href="https://ko-fi.com/florianschwarz46395" target="_blank" rel="noopener noreferrer"><img src="../../assets/treat-cat.svg" alt="" width="224" height="222"><span>Offri un bocconcino al gatto su Ko-&#8288;fi</span></a></p><p><a href="../../it/note-legali/">Note legali</a> <a href="../../it/privacy/">Privacy</a></p></footer>
 </body>
 </html>

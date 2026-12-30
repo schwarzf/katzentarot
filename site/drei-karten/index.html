@@ -10,125 +10,23 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Katzentarot">
   <meta property="og:locale" content="de_DE">
-  <meta property="og:url" content="https://schwarzf.github.io/katzentarot/drei-karten/">
-  <meta property="og:image" content="https://schwarzf.github.io/katzentarot/assets/previews/de/katzentarot.jpg">
+  <meta property="og:url" content="https://felinopia.com/drei-karten/">
+  <meta property="og:image" content="https://felinopia.com/assets/previews/de/katzentarot.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="alternate" hreflang="de" href="https://schwarzf.github.io/katzentarot/drei-karten/">
-  <link rel="alternate" hreflang="en" href="https://schwarzf.github.io/katzentarot/en/three-cards/">
-  <link rel="alternate" hreflang="fr" href="https://schwarzf.github.io/katzentarot/fr/trois-cartes/">
-  <link rel="alternate" hreflang="es" href="https://schwarzf.github.io/katzentarot/es/tres-cartas/">
-  <link rel="alternate" hreflang="pt-BR" href="https://schwarzf.github.io/katzentarot/pt/tres-cartas/">
-  <link rel="alternate" hreflang="it" href="https://schwarzf.github.io/katzentarot/it/tre-carte/">
-  <link rel="alternate" hreflang="x-default" href="https://schwarzf.github.io/katzentarot/en/three-cards/">
-  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
-  <link rel="manifest" href="../assets/app-de.webmanifest">
-  <meta name="theme-color" content="#f1e8d4" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0b1222" media="(prefers-color-scheme: dark)">
-  <script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
-  <link rel="stylesheet" href="../assets/style.css?v=1b8b1a1203">
-  <script src="../assets/labels-de.js?v=1b8b1a1203" defer></script>
-  <script src="../assets/deck-de.js?v=1b8b1a1203" defer></script>
-  <script src="../assets/cat.js?v=1b8b1a1203" defer></script>
-  <script src="../assets/days.js?v=1b8b1a1203" defer></script>
-  <script src="../assets/sound.js?v=1b8b1a1203" defer></script>
-  <script src="../assets/page.js?v=1b8b1a1203" defer></script>
-  <script src="../assets/picture.js?v=1b8b1a1203" defer></script>
-  <script src="../assets/share.js?v=1b8b1a1203" defer></script>
-  <script src="../assets/occasions.js?v=1b8b1a1203" defer></script>
-  <script src="../assets/rewards.js?v=1b8b1a1203" defer></script>
-  <script src="../assets/draw.js?v=1b8b1a1203" defer></script>
-  <script src="../assets/spread.js?v=1b8b1a1203" defer></script>
+  <link rel="canonical" href="https://felinopia.com/drei-karten/">
+  <script src="../umzug.js"></script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://felinopia.com/drei-karten/"></noscript>
+  <style>body{margin:0;padding:12vh 1.25rem;background:#f1e8d4;color:#15233f;font:1.1rem/1.6 system-ui,sans-serif;text-align:center}main{max-width:34rem;margin:auto}h1{line-height:1.2}a{color:inherit}.button,button{display:inline-block;margin:.4rem;padding:.7rem 1.2rem;border:1.5px solid #b98f45;border-radius:2rem;background:none;color:inherit;font:inherit;text-decoration:none;cursor:pointer}[hidden]{display:none}@media(prefers-color-scheme:dark){body{background:#0b1222;color:#f3e6c8}}</style>
 </head>
-<body data-base="../" data-version="1b8b1a1203">
-  <header>
-    <nav class="menu" aria-label="Hauptmenü"><a href="../" aria-current="true">Karte ziehen</a><a href="../album/">Album</a><a href="../karten/">Alle Karten</a></nav>
-    <details class="languages"><summary aria-label="Sprache: Deutsch (DE)" data-code="de"><span>Deutsch</span></summary><div><a href="../en/three-cards/" lang="en" hreflang="en">English</a><a href="../fr/trois-cartes/" lang="fr" hreflang="fr">Français</a><a href="../es/tres-cartas/" lang="es" hreflang="es">Español</a><a href="../pt/tres-cartas/" lang="pt-BR" hreflang="pt-BR">Português</a><a href="../it/tre-carte/" lang="it" hreflang="it">Italiano</a></div></details>
-    <button id="theme" type="button" hidden></button>
-  </header>
+<body>
   <main>
-    <h1>Drei Karten ziehen</h1>
-    <p class="lead">Dreh die Karten um. In welcher Reihenfolge, entscheidest du.</p>
-    <nav class="modes" aria-label="Legung"><a href="../">Eine Karte</a><a href="../drei-karten/" aria-current="page">Drei Karten</a><a href="../du-und-deine-katze/">Du &amp; Katze</a></nav>
-    <noscript><p>Zum Kartenziehen braucht diese Seite JavaScript.</p></noscript>
-    <script>var early=[];function keepEarly(e){var p=e.target.closest('.pick');if(p&&early.indexOf(p)<0)early.push(p)}addEventListener('click',keepEarly)</script>
-    <div id="spread">
-      <div class="trio">
-        <div class="spot" data-owner="0">
-          <p class="spot-name">Vergangenheit</p>
-          <button class="pick" type="button" aria-label="Vergangenheit: Karte umdrehen"><img src="../cards/back.svg" alt="" width="700" height="1200"></button>
-        </div>
-        <div class="spot" data-owner="0">
-          <p class="spot-name">Gegenwart</p>
-          <button class="pick" type="button" aria-label="Gegenwart: Karte umdrehen"><img src="../cards/back.svg" alt="" width="700" height="1200"></button>
-        </div>
-        <div class="spot" data-owner="0">
-          <p class="spot-name">Zukunft</p>
-          <button class="pick" type="button" aria-label="Zukunft: Karte umdrehen"><img src="../cards/back.svg" alt="" width="700" height="1200"></button>
-        </div>
-      </div>
-      <div class="readings" aria-live="polite">
-        <section hidden>
-          <p class="place"><span>Vergangenheit</span>: Was hinter dir liegt</p>
-          <h2 tabindex="-1"></h2>
-          <blockquote></blockquote>
-          <p class="detail"></p>
-          <p><a class="more" href="../">Mehr zu dieser Karte</a></p>
-        </section>
-        <section hidden>
-          <p class="place"><span>Gegenwart</span>: Was gerade wichtig ist</p>
-          <h2 tabindex="-1"></h2>
-          <blockquote></blockquote>
-          <p class="detail"></p>
-          <p><a class="more" href="../">Mehr zu dieser Karte</a></p>
-        </section>
-        <section hidden>
-          <p class="place"><span>Zukunft</span>: Wohin es gehen kann</p>
-          <h2 tabindex="-1"></h2>
-          <blockquote></blockquote>
-          <p class="detail"></p>
-          <p><a class="more" href="../">Mehr zu dieser Karte</a></p>
-        </section>
-      </div>
-      <section class="sum" data-major="Die großen Arkana überwiegen. Es geht um ein größeres Thema in deinem Leben, nicht nur um den heutigen Tag." data-staebe="Die Stäbe überwiegen. Energie und Ideen sind genug da. Such dir eine aus und fang damit an." data-kelche="Die Kelche überwiegen. Im Mittelpunkt stehen Gefühle und die Menschen, die dir nah sind." data-schwerter="Die Schwerter überwiegen. Vieles spielt sich gerade im Kopf ab. Ein offenes Gespräch bringt mehr als weiteres Grübeln." data-muenzen="Die Münzen überwiegen. Es geht um Alltag, Arbeit und Besitz. Kleine, praktische Schritte helfen am meisten." data-mixed="Drei verschiedene Bereiche, und keiner überwiegt. Fang mit der Karte an, die dich am meisten anspricht." hidden>
-        <h2>Alle drei zusammen</h2>
-        <p></p>
-      </section>
-      <p class="actions" hidden><button id="share" type="button" data-label="Karten teilen">Karten teilen</button> <button id="again" type="button">Neu mischen</button></p>
-      <section id="sharing" aria-label="Teilen" hidden>
-        <img alt="" hidden>
-        <div>
-          <fieldset class="format"><legend>Format</legend><label><input type="radio" name="format" value="story" checked><span>Story</span></label><label><input type="radio" name="format" value="post"><span>Beitrag</span></label></fieldset>
-          <label class="name" data-label="„{name}“ auf dem Bild und im Link nennen" hidden><input type="checkbox" id="with-name" checked> <span></span></label>
-          <p class="actions"><button id="share-image" type="button" hidden>Bild teilen</button> <a id="save-image" hidden>Bild speichern</a> <button id="send-link" type="button" data-label="Link teilen">Link teilen</button></p>
-          <p id="platforms">Teilen über: <a target="_blank" rel="noopener noreferrer">WhatsApp</a> <a target="_blank" rel="noopener noreferrer">Facebook</a> <a target="_blank" rel="noopener noreferrer">Pinterest</a></p>
-          <p class="hint holding"></p>
-          <p class="hint" role="status"></p>
-          <p class="treat"><a href="https://ko-fi.com/florianschwarz46395" target="_blank" rel="noopener noreferrer"><img src="../assets/treat-cat.svg" alt="" width="224" height="222"><span>Spendiere der Katze ein Leckerli auf Ko-&#8288;fi</span></a></p>
-        </div>
-      </section>
-    </div>
-    <p class="sound"><button id="sound" type="button" hidden></button></p>
-    <aside class="own" data-slot="0" aria-labelledby="own-0">
-      <img src="../assets/own-cat.svg" alt="" width="364" height="452">
-      <div>
-        <h2 id="own-0">Deine Katze auf den Karten</h2>
-        <p>Wähle Fell, Muster, Alter, Augen und Namen. Danach spielt sie die Hauptrolle.</p>
-        <a href="../meine-katze/">Katze gestalten</a>
-      </div>
-    </aside>
-    <section class="others">
-      <h2>Noch mehr Karten</h2>
-      <ul>
-        <li><a href="../quiz/">Welche Karte ist deine Katze?</a> <span>Sechs Fragen, eine Antwort.</span></li>
-        <li><a href="../keltisches-kreuz/">Keltisches Kreuz</a> <span>Zehn Karten für eine große Frage.</span></li>
-        <li><a href="../zwei-katzen/">Zwei Katzen</a> <span>Wie kommen die beiden miteinander aus?</span></li>
-        <li><a href="../jahreskarte/">Jahreskarte</a> <span>Eine Karte für das ganze Jahr.</span></li>
-      </ul>
-    </section>
+    <h1>Das Katzentarot ist umgezogen</h1>
+    <p>Du findest es jetzt unter felinopia.com.</p>
+    <p id="app" hidden>Diese App gehört noch zur alten Adresse. Öffne die neue: Album, Tagebuch und deine Katze kommen mit, und dort steht, wie du die App wieder auf den Startbildschirm legst. Klappt das nicht, kopiere den Link und öffne ihn in deinem Browser. Er enthält auch deine Notizen, gib ihn deshalb nicht weiter.</p>
+    <p><a class="button" id="open" href="https://felinopia.com/drei-karten/" data-app="app/">Weiter zu felinopia.com</a> <button id="copy" type="button" data-done="Link kopiert" data-failed="Das Kopieren hat nicht geklappt." hidden>Link kopieren</button></p>
+    <p role="status"></p>
   </main>
-  <footer><p>Nur zur Unterhaltung. Die Katze übernimmt keine Verantwortung.</p><p class="treat"><a href="https://ko-fi.com/florianschwarz46395" target="_blank" rel="noopener noreferrer"><img src="../assets/treat-cat.svg" alt="" width="224" height="222"><span>Spendiere der Katze ein Leckerli auf Ko-&#8288;fi</span></a></p><p><a href="../impressum/">Impressum</a> <a href="../datenschutz/">Datenschutz</a></p></footer>
 </body>
 </html>

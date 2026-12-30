@@ -10,116 +10,23 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Tarot des chats">
   <meta property="og:locale" content="fr_FR">
-  <meta property="og:url" content="https://schwarzf.github.io/katzentarot/fr/mon-chat/">
-  <meta property="og:image" content="https://schwarzf.github.io/katzentarot/assets/previews/fr/katzentarot.jpg">
+  <meta property="og:url" content="https://felinopia.com/fr/mon-chat/">
+  <meta property="og:image" content="https://felinopia.com/assets/previews/fr/katzentarot.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="alternate" hreflang="de" href="https://schwarzf.github.io/katzentarot/meine-katze/">
-  <link rel="alternate" hreflang="en" href="https://schwarzf.github.io/katzentarot/en/my-cat/">
-  <link rel="alternate" hreflang="fr" href="https://schwarzf.github.io/katzentarot/fr/mon-chat/">
-  <link rel="alternate" hreflang="es" href="https://schwarzf.github.io/katzentarot/es/mi-gato/">
-  <link rel="alternate" hreflang="pt-BR" href="https://schwarzf.github.io/katzentarot/pt/meu-gato/">
-  <link rel="alternate" hreflang="it" href="https://schwarzf.github.io/katzentarot/it/il-mio-gatto/">
-  <link rel="alternate" hreflang="x-default" href="https://schwarzf.github.io/katzentarot/en/my-cat/">
-  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
-  <link rel="manifest" href="../../assets/app-fr.webmanifest">
-  <meta name="theme-color" content="#f1e8d4" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0b1222" media="(prefers-color-scheme: dark)">
-  <script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
-  <link rel="stylesheet" href="../../assets/style.css?v=1b8b1a1203">
-  <script src="../../assets/labels-fr.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/deck-fr.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/cat.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/days.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/page.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/rewards.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/chooser.js?v=1b8b1a1203" defer></script>
-  <script src="../../assets/editor.js?v=1b8b1a1203" defer></script>
+  <link rel="canonical" href="https://felinopia.com/fr/mon-chat/">
+  <script src="../../umzug.js"></script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://felinopia.com/fr/mon-chat/"></noscript>
+  <style>body{margin:0;padding:12vh 1.25rem;background:#f1e8d4;color:#15233f;font:1.1rem/1.6 system-ui,sans-serif;text-align:center}main{max-width:34rem;margin:auto}h1{line-height:1.2}a{color:inherit}.button,button{display:inline-block;margin:.4rem;padding:.7rem 1.2rem;border:1.5px solid #b98f45;border-radius:2rem;background:none;color:inherit;font:inherit;text-decoration:none;cursor:pointer}[hidden]{display:none}@media(prefers-color-scheme:dark){body{background:#0b1222;color:#f3e6c8}}</style>
 </head>
-<body data-base="../../" data-version="1b8b1a1203" data-draw="Tirer une carte" data-draw-named="Tirer avec {name}" data-draw-both="Tirer pour les deux chats" data-cleared="Ton chat a été supprimé." data-blocked="Ton navigateur n’autorise pas l’enregistrement, ton chat ne peut donc pas apparaître sur les cartes." data-failed="L’aperçu ne se charge pas. Vérifie ta connexion et choisis à nouveau.">
-  <header>
-    <nav class="menu" aria-label="Menu principal"><a href="../../fr/">Tirer une carte</a><a href="../../fr/album/">Album</a><a href="../../fr/cartes/">Toutes les cartes</a></nav>
-    <details class="languages"><summary aria-label="Langue: Français (FR)" data-code="fr"><span>Français</span></summary><div><a href="../../meine-katze/" lang="de" hreflang="de">Deutsch</a><a href="../../en/my-cat/" lang="en" hreflang="en">English</a><a href="../../es/mi-gato/" lang="es" hreflang="es">Español</a><a href="../../pt/meu-gato/" lang="pt-BR" hreflang="pt-BR">Português</a><a href="../../it/il-mio-gatto/" lang="it" hreflang="it">Italiano</a></div></details>
-    <button id="theme" type="button" hidden></button>
-  </header>
+<body>
   <main>
-    <h1>Ton chat dans le tarot</h1>
-    <p class="lead">Compose ton chat. Il jouera ensuite le rôle principal sur les cartes.</p>
-    <noscript><p>Cette page a besoin de JavaScript pour créer ton chat.</p></noscript>
-    <nav class="modes which" id="which" aria-label="Quel chat ?" hidden><a href="#1">Premier chat</a><a href="#2">Deuxième chat</a></nav>
-    <div class="studio" hidden>
-      <div class="stage"><img id="preview" src="../../cards/back.svg" alt="Aperçu de ton chat" width="700" height="1200"></div>
-      <form id="editor" action="../" data-both="../../fr/deux-chats/" method="get">
-        <fieldset class="coat">
-          <legend>Pelage</legend>
-          <div class="options">
-            <label><input type="radio" name="coat" value="ginger"><span>Roux</span></label>
-            <label><input type="radio" name="coat" value="cream"><span>Crème</span></label>
-            <label><input type="radio" name="coat" value="brown"><span>Brun</span></label>
-            <label><input type="radio" name="coat" value="grey"><span>Gris</span></label>
-            <label><input type="radio" name="coat" value="black"><span>Noir</span></label>
-            <label><input type="radio" name="coat" value="white"><span>Blanc</span></label>
-          </div>
-        </fieldset>
-        <fieldset class="pattern">
-          <legend>Motif</legend>
-          <div class="options">
-            <label><input type="radio" name="pattern" value="plain"><span>Uni</span></label>
-            <label><input type="radio" name="pattern" value="bib"><span>Poitrail blanc</span></label>
-            <label><input type="radio" name="pattern" value="tabby"><span>Tigré</span></label>
-            <label><input type="radio" name="pattern" value="tabbybib"><span>Tigré et blanc</span></label>
-            <label><input type="radio" name="pattern" value="spotted"><span>Tacheté</span></label>
-            <label><input type="radio" name="pattern" value="marbled"><span>Marbré</span></label>
-            <label><input type="radio" name="pattern" value="patches"><span>Taches</span></label>
-            <label><input type="radio" name="pattern" value="calico"><span>Calico</span></label>
-            <label><input type="radio" name="pattern" value="tortie"><span>Écaille de tortue</span></label>
-            <label><input type="radio" name="pattern" value="mask"><span>Masque sombre</span></label>
-          </div>
-        </fieldset>
-        <fieldset class="hair">
-          <legend>Longueur du poil</legend>
-          <div class="options">
-            <label><input type="radio" name="hair" value="short"><span>Court</span></label>
-            <label><input type="radio" name="hair" value="long"><span>Long</span></label>
-          </div>
-        </fieldset>
-        <fieldset class="age">
-          <legend>Âge</legend>
-          <div class="options">
-            <label><input type="radio" name="age" value="adult"><span>Adulte</span></label>
-            <label><input type="radio" name="age" value="kitten"><span>Chaton</span></label>
-          </div>
-        </fieldset>
-        <fieldset class="eyes">
-          <legend>Yeux</legend>
-          <div class="options">
-            <label><input type="radio" name="eyes" value="green"><span>Verts</span></label>
-            <label><input type="radio" name="eyes" value="yellow"><span>Jaunes</span></label>
-            <label><input type="radio" name="eyes" value="copper"><span>Cuivre</span></label>
-            <label><input type="radio" name="eyes" value="blue"><span>Bleus</span></label>
-            <label><input type="radio" name="eyes" value="odd"><span>Vairons</span></label>
-          </div>
-        </fieldset>
-        <fieldset class="extras" id="extras">
-          <legend>Récompenses</legend>
-          <p>Chaque nouvelle carte du jour te rapproche de la suivante.</p>
-          <div class="options">
-            <label><input type="checkbox" name="scarf" value="on"><span>Foulard <small>dès 7 cartes</small></span></label>
-            <label><input type="checkbox" name="hat" value="on"><span>Chapeau de magicien <small>dès 30 cartes</small></span></label>
-            <label><input type="checkbox" name="gold" value="on"><span>Dos de carte doré <small>dès 78 cartes</small></span></label>
-          </div>
-        </fieldset>
-        <label class="name" for="name">Nom</label>
-        <input type="text" id="name" name="name" maxlength="16" autocomplete="off" spellcheck="false">
-        <p class="actions"><button type="submit">Tirer une carte</button> <button type="button" id="clear" hidden>Supprimer le chat</button></p>
-        <p class="hint" id="status" role="status"></p>
-        <p class="hint">Ton chat n’est enregistré que dans ce navigateur. Si tu partages une carte, son apparence et son nom figurent dans le lien.</p>
-      </form>
-    </div>
-    <p class="remember">Ton chat est décédé ? <a href="../../fr/souvenir/">Créer une carte du souvenir</a></p>
+    <h1>Le Tarot des chats a déménagé</h1>
+    <p>Tu le trouves maintenant sur felinopia.com.</p>
+    <p id="app" hidden>Cette app est encore liée à l’ancienne adresse. Ouvre la nouvelle : ton album, ton journal et ton chat te suivent, et tu y verras comment remettre l’app sur ton écran d’accueil. Si cela ne marche pas, copie le lien et ouvre-le dans ton navigateur. Il contient aussi tes notes, ne le transmets donc à personne.</p>
+    <p><a class="button" id="open" href="https://felinopia.com/fr/mon-chat/" data-app="fr/app/">Continuer vers felinopia.com</a> <button id="copy" type="button" data-done="Lien copié" data-failed="La copie n’a pas fonctionné." hidden>Copier le lien</button></p>
+    <p role="status"></p>
   </main>
-  <footer><p>Pour le plaisir uniquement. Le chat décline toute responsabilité.</p><p class="treat"><a href="https://ko-fi.com/florianschwarz46395" target="_blank" rel="noopener noreferrer"><img src="../../assets/treat-cat.svg" alt="" width="224" height="222"><span>Offre une friandise au chat sur Ko-&#8288;fi</span></a></p><p><a href="../../fr/mentions-legales/">Mentions légales</a> <a href="../../fr/confidentialite/">Confidentialité</a></p></footer>
 </body>
 </html>

@@ -1,4 +1,4 @@
-name: Testen und veröffentlichen
+name: Weiterleitung veröffentlichen
 
 on:
   push:
@@ -13,66 +13,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  test:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
-        with:
-          python-version: '3.15'
-      - uses: actions/setup-node@v7
-        with:
-          node-version: 26
-          cache: npm
-      - run: pip install -r tools/requirements.txt
-      - run: npm ci
-      - run: npm run lint
-      - run: ruff check tools
-      # Gebaute Dateien sind eingecheckt und müssen zu den Quellen passen.
-      - run: npm run build
-      - run: test -z "$(git status --porcelain)" || { git status --short; exit 1; }
-      - run: npm run test:unit
-      - uses: actions/upload-pages-artifact@v5
-        with:
-          path: site
-
-  # WebKit ist die Technik hinter Safari auf iPad und iPhone, Chromium steckt in Chrome, Edge und den meisten Android-Browsern.
-  browser:
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    strategy:
-      fail-fast: false
-      matrix:
-        browser: [chromium, webkit, firefox]
-    steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
-        with:
-          node-version: 26
-          cache: npm
-      - run: npm ci
-      # Die Downloads hängen gelegentlich. Dann setzen sie nach kurzer Zeit neu an, statt den Lauf zu blockieren.
-      - run: |
-          retry() { for attempt in 1 2 3; do "$@" && return 0; sudo dpkg --configure -a; done; return 1; }
-          echo 'Acquire::Retries "5"; Acquire::http::Timeout "15";' | sudo tee /etc/apt/apt.conf.d/99retry
-          retry sudo env "PATH=$PATH" timeout -k 5 240 npx playwright install-deps ${{ matrix.browser }}
-          retry timeout -k 5 120 npx playwright install ${{ matrix.browser }}
-          retry sudo timeout -k 5 60 apt-get install -y pulseaudio pulseaudio-utils
-        timeout-minutes: 20
-      # Der Server hat keine Tonausgabe. Ein stummes Ausgabegerät lässt Töne trotzdem wirklich ablaufen.
-      # Der stille Dauerton hält es wach, sonst holt es neue Töne nur etwa alle zwei Sekunden ab.
-      - run: |
-          pulseaudio --start --exit-idle-time=-1
-          nohup pacat --latency-msec=20 /dev/zero > /dev/null 2>&1 &
-          sleep 1
-          pactl list sinks | grep -E 'Name|Latency'
-      - run: npm run test:browser
-        env:
-          BROWSER: ${{ matrix.browser }}
-
-  # Läuft nur, wenn alle Tests bestanden sind.
   deploy:
-    needs: [test, browser]
     runs-on: ubuntu-latest
     permissions:
       pages: write
@@ -81,5 +22,9 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - uses: actions/checkout@v7
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
       - id: deployment
         uses: actions/deploy-pages@v5
